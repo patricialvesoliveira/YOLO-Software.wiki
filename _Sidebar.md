@@ -1,4 +1,4 @@
-# Installation Guide
+# [Installation Guide](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Installation-Guide)
 
 - [Hardware Components](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Hardware-Components)
 - [Setting up the Raspberry-Pi](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Setting-up-the-RaspBerry-pi)

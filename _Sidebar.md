@@ -16,3 +16,19 @@
 - [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile)
 - [PersonalityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile)
 - [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile)
+
+**Behavior Classes**
+- [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior)
+- [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior)
+- [SimpleBehavior Hierarchy](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior-Hierarchy)
+
+
+**Sensor and Actuator Classes**
+- [TouchSensor](https://github.com/patricialvesoliveira/YOLO-Software/wiki/TouchSensor)
+- [OpticalSensor](https://github.com/patricialvesoliveira/YOLO-Software/wiki/OpticalSensor)
+- [LED Actuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/LEDActuator)
+- [Wheel Actuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/WheelActuator)
+
+**Enumeration and Constants**
+- [Body Related Enumerations](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body-Related-Enumerations)
+- [Mind Related Enumerations](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind-Related-Enumerations)

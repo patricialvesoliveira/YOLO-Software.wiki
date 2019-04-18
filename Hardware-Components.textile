@@ -1,0 +1,6 @@
+The hardware components needed to execute the system are:
+* Raspberry-Pi Zero W
+* Micro SD Card with an SD adapter, with 16GB or more
+* Mini-HDMI to HDMI adapter
+* Micro USB charger
+* Micro USB male to USB female

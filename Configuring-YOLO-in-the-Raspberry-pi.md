@@ -1,2 +1,42 @@
 Now that the Raspberry Pi is configured, the project code along with some additional imported libraries must be installed. As our software was developed in Python (v 2.7), the code and packages can be easily installed the following way:
-1. Connect to the Raspberry Pi through SSH (using its IP address) and copy to it the project files. The project files are available in GitHub. To directly connect to the Pi through SSH in Windows, programs such as PUTTY can be used. A PUTTY screenshot is provided in Figure 1. In addition, WinSCP can be used to easily transfer the files through SSH.
+1. Connect to the Raspberry Pi through SSH (using its IP address) and copy to it the project files. The project files are available in [GitHub](https://github.com/patricialvesoliveira/YOLO-Software). To directly connect to the Pi through SSH in Windows, programs such as PUTTY can be used. A PUTTY screenshot is provided in Figure 1. In addition, WinSCP can be used to easily transfer the files through SSH.
+2. Update and upgrade the OS to the latest version:
+
+            sudo apt-get update;
+
+            sudo apt-get upgrade;
+3. Install pip (the Python's package manager):
+
+            sudo apt-get install python-pip
+4. Install the numpy package:
+
+sudo apt-get install python-numpy
+
+5. Install the color package:
+
+`sudo pip install colour`
+
+6. Re-update the OS packages to the latest version:
+
+`sudo apt-get update;`
+
+7. Clone the Neopixel drivers (Python wrapper for the robot's LEDs) from git and install them:
+
+`sudo apt-get install build-essential python-dev git scons swig;`
+
+`git clone https://github.com/jgarff/rpi_ws281x.git;`
+
+`cd rpi_ws281x;`
+
+`sudo scons;`
+
+`cd python;`
+
+`sudo python setup.py install;`
+
+
+
+ 
+
+ 
+ 

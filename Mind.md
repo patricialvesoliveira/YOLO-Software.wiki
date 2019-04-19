@@ -66,7 +66,7 @@ Triggers the robot to immediately perform another behavior.
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | newBehavior: ComposedBehavior | The new behavior to be performed. |
 
-## Example
+# Example
 
 ```python 
 body = Body()

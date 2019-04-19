@@ -4,36 +4,43 @@ Now that the Raspberry Pi is configured, the project code along with some additi
 
 ```bash
    sudo apt-get update;
-   sudo apt-get upgrade;´´´
+   sudo apt-get upgrade;
+```
 
 3. Install pip (the Python's package manager):
 
-            sudo apt-get install python-pip
+```bash
+   sudo apt-get install python-pip
+```
+
 4. Install the numpy package:
 
-sudo apt-get install python-numpy
+```bash
+   sudo apt-get install python-numpy
+```
 
 5. Install the color package:
 
-`sudo pip install colour`
+```bash
+   sudo pip install colour
+```
 
 6. Re-update the OS packages to the latest version:
 
-`sudo apt-get update;`
+```bash
+   sudo apt-get update;
+```
 
 7. Clone the Neopixel drivers (Python wrapper for the robot's LEDs) from git and install them:
 
-`sudo apt-get install build-essential python-dev git scons swig;`
-
-`git clone https://github.com/jgarff/rpi_ws281x.git;`
-
-`cd rpi_ws281x;`
-
-`sudo scons;`
-
-`cd python;`
-
-`sudo python setup.py install;`
+```bash
+   sudo apt-get install build-essential python-dev git scons swig;
+   git clone https://github.com/jgarff/rpi_ws281x.git;
+   cd rpi_ws281x;
+   sudo scons;
+   cd python;
+   sudo python setup.py install;
+```
 
 
 

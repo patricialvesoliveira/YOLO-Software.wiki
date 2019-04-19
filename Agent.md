@@ -1,18 +1,16 @@
-# Agent
-
-## Description
+# Description
 
 This class is responsible for initializing the robot, given the personality and creativity profiles. Instances of agent automatically generate a Body instance which can be obtained using `getBodyRef`. Agent encapsulates all the functionalities of our robot and commands it to act through the method interact.
 
-## Attributes and Constructor
+# Attributes and Constructor
 
-### Constructor
+## Constructor
 
 ```python 
 Agent(name)
 ```
 
-### Attributes
+## Attributes
 
 |Name: Type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
@@ -25,15 +23,15 @@ Agent(name)
 
 
 
-## Methods
+# Methods
 
 ```python 
 interact(generalProfile = None, personalityProfile = None, creativityProfile = None): void
 ```
-### Description
+## Description
 This method triggers the beginning of a new interaction.
 
-### Parameters
+## Parameters
 
 |Name: Type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
@@ -47,10 +45,10 @@ This method triggers the beginning of a new interaction.
 ```python 
 getBodyRef(): void
 ```
-### Description
+## Description
 This method returns the Body instance associated to the agent. This instance is necessary when creating new SimpleBehaviors and ComposedBehaviors.
 
-## Example
+# Example
 
 ```python
 agent = Agent("YOLO")

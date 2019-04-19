@@ -1,6 +1,6 @@
 # Description
 
-This class is responsible for initializing the robot, given the personality and creativity profiles. Instances of agent automatically generate a Body instance which can be obtained using `getBodyRef`. Agent encapsulates all the functionalities of our robot and commands it to act through the method interact.
+This class is responsible for initializing the robot, given the personality and creativity profiles. Instances of agent automatically generate a [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) instance which can be obtained using `getBodyRef`. Agent encapsulates all the functionalities of our robot and commands it to act through the method `interact`.
 
 # Attributes and Constructor
 
@@ -12,14 +12,14 @@ Agent(name)
 
 ## Attributes
 
-|Name: Type| Description|
+|Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | name: string                                 | The name given to the agent.                                                        |
 | body: Body                                   | The Body of this agent instance.                                                    |
 | mind: Mind                                   | The Mind of this agent instance.                                                    |
-| defaultCreativityProfile: PersonalityProfile | The default PersonalityProfile to be considered when no other one is parameterized. |
-| defaultGeneralProfile: CreativityProfile     | The default CreativityProfile to be considered when no other one is parameterized.  |
-| defaultGeneralProfile: GeneralProfile        | The default GeneralProfile to be considered when no other one is parameterized.     |
+| defaultCreativityProfile: [PersonalityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile) | The default [PersonalityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile) to be considered when no other one is parameterized. |
+| defaultGeneralProfile: [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) | The default [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) to be considered when no other one is parameterized.  |
+| defaultGeneralProfile: [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) | The default [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) to be considered when no other one is parameterized.     |
 
 
 
@@ -33,20 +33,20 @@ This method triggers the beginning of a new interaction.
 
 ## Parameters
 
-|Name: Type| Description|
+|Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
-| personalityProfile: PersonalityProfile    | Indicates the PersonalityProfile the robot will use during an interaction.                                                       |
+| personalityProfile: [PersonalityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile) | Indicates the [PersonalityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile) the robot will use during an interaction.                                                       |
 | personalityProfile: string   | Indicates a PersonalityProfile preset to be used by the robot during an interaction. The current valid presets include “PUNK”, ”AFFECTIVE”, ”ALOOF”.                                                    |
-| generalProfile: GeneralProfile  | Indicates the GeneralProfile the  robot will use during an interaction.                                                   |
-| generalProfile: string | Indicates a GeneralProfile preset to be used by the robot during an interaction. The current valid presets include “PUNK”, ”AFFECTIVE”, ”ALOOF”. |
-| creativityProfile: CreativityProfile     | Indicates the CreativityProfile the robot will use during an interaction.  |
-| creativityProfile: string        | Indicates a CreativityProfile preset to be used by the robot during an interaction. The current valid presets include “PUNK”, ”AFFECTIVE”, ”ALOOF”.     |
+| generalProfile: [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) | Indicates the [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) the  robot will use during an interaction.                                                   |
+| generalProfile: string | Indicates a [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) preset to be used by the robot during an interaction. The current valid presets include “PUNK”, ”AFFECTIVE”, ”ALOOF”. |
+| creativityProfile: [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) | Indicates the [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) the robot will use during an interaction.  |
+| creativityProfile: string        | Indicates a [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) preset to be used by the robot during an interaction. The current valid presets include “PUNK”, ”AFFECTIVE”, ”ALOOF”.     |
 
 ```python 
 getBodyRef(): void
 ```
 ## Description
-This method returns the Body instance associated to the agent. This instance is necessary when creating new SimpleBehaviors and ComposedBehaviors.
+This method returns the [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) instance associated to the agent. This instance is necessary when creating new [SimpleBehaviors](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehaviors) and [ComposedBehaviors](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehaviors).
 
 # Example
 

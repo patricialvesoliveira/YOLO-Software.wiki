@@ -15,8 +15,8 @@ Agent(name)
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | name: string                                 | The name given to the agent.                                                        |
-| body: Body                                   | The Body of this agent instance.                                                    |
-| mind: Mind                                   | The Mind of this agent instance.                                                    |
+| body: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body)  | The Body of this agent instance.                                                    |
+| mind: [Mind](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind) | The Mind of this agent instance.                                                    |
 | defaultCreativityProfile: [PersonalityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile) | The default [PersonalityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile) to be considered when no other one is parameterized. |
 | defaultGeneralProfile: [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) | The default [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) to be considered when no other one is parameterized.  |
 | defaultGeneralProfile: [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) | The default [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) to be considered when no other one is parameterized.     |

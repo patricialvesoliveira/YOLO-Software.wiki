@@ -2,7 +2,7 @@
 
 This class is responsible for initializing the robot, given the personality and creativity profiles. Instances of agent automatically generate a [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) instance which can be obtained using `getBodyRef`. Agent encapsulates all the functionalities of our robot and commands it to act through the method `interact`.
 
-# Attributes and Constructor
+# Constructor and Attributes
 
 ## Constructor
 

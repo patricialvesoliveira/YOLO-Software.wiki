@@ -22,6 +22,7 @@ network={
 interface wlan0
 static ip_address= <static ip address>
 static routers= <router address>
-static domain_name_servers= <dns address>```
+static domain_name_servers= <dns address>
+```
 
 

@@ -40,6 +40,7 @@ update(): void
 ## Description
 This method updates the robot behavior schedule.
 
+------------------------------------------------
 
 ```python 
 predictShape(pointDataArray): ShapeType
@@ -52,6 +53,8 @@ A shape is returned based on the array of points given by the OpticalSensor used
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | pointDataArray: Vector2D[] | The array of points recorded while the robot was moved. |
+
+------------------------------------------------
 
 ```python 
 resetCurrAndSetNewBehavior(newBehavior): void

@@ -14,7 +14,7 @@ Mind(body, generalProfile, personalityProfile, creativityProfile)
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
-| body: Body                                 | A reference to the agent’s Body instance. |
+| body: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) | A reference to the agent’s Body instance. |
 | generalProfile: [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) | Indicates the [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) the mind will consider during an interaction. |
 | personalityProfile: [PersonalityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile) | Indicates the [PersonalityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile) the mind will consider during an interaction. |
 | creativityProfile: [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) | Indicates the [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) the mind will consider during an interaction. |

@@ -9,7 +9,7 @@ This class allows the direct manipulation of the robot’s crown lights (Depicte
 ## Constructor
 
 ```python 
-LEDBehavior()
+LEDActuator()
 ```
 
 # Methods

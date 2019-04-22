@@ -15,10 +15,10 @@ GeneralProfile(name, helloBehavior, goodbyeBehavior, pupeteerBehavior, idleBehav
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | name: string                                 | The name given to the profile. |
-| helloBehavior: ComposedBehavior | ComposedBehavior executed when the current interaction starts. |
-| goodbyeBehavior: ComposedBehavior | ComposedBehavior executed when the current interaction ends. |
-| pupeteerBehavior: ComposedBehavior | ComposedBehavior executed while the robot is held. |
-| idleBehavior: ComposedBehavior | ComposedBehavior executed while the robot waits for events to be triggered. |
+| helloBehavior: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior)| [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) executed when the current interaction starts. |
+| goodbyeBehavior: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) | [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) executed when the current interaction ends. |
+| pupeteerBehavior: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) | [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) executed while the robot is held. |
+| idleBehavior: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) | [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) executed while the robot waits for events to be triggered. |
 
 ## Example
 

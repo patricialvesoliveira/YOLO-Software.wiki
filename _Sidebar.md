@@ -5,7 +5,7 @@
 - [Configuring YOLO in the Raspberry-Pi](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Configuring-YOLO-in-the-Raspberry-pi)
 - [Executing YOLO](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Executing-YOLO)
 
-# API Documentation
+[API Documentation](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Documentation)
 
 **High-level Classes**
 - [Agent](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Agent)

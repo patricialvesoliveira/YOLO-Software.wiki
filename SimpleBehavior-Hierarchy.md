@@ -13,3 +13,18 @@ MoveBehavior sub-classes:
 - MoveRect: The robots' motors move the robot in a ladder-type path;
 - MoveForwardAndBack: The robots' motors make the robot go in a straight line following two opposing directions alternately;
 - MoveSpikes: The robots' motors make the robot follow a spiked path.
+
+# Example
+
+```python
+moveBehaviorExample = MoveBehaviorLoops(bodyRef, 95, MovementDirection.FORWARD, 2, 1.5)
+blinkBehaviorExample = BlinkBehaviorEaseInOut(bodyRef, bodyColor, ColorBrightness.HIGH, 2, 3.0, Color(rgb=(0.0, 0.0, 1.0)))
+while true:
+  moveBehaviorExample.applyBehavior()
+  if moveBehaviorExample.isOver:
+    blinkBehaviorExample.applyBehavior()
+  if blinkBehaviorExample.isOver:
+    break
+moveBehaviorExample.finishBehavior()
+blinkBehaviorExample.finishBehavior()
+```

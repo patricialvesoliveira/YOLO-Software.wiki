@@ -14,8 +14,8 @@ ComposedBehavior(bodyRef, behaviorList)
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
-| bodyRef: Body                                 | A reference to the Body of the Agent instance being applied. This reference is needed so that the behavior has access to the actuators while it is being executed. |
-| behaviorList: SimpleBehavior[] | The list of SimpleBehaviors that constitute this ComposedBehavior. |
+| bodyRef: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) | A reference to the [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) of the [Agent](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Agent) instance being applied. This reference is needed so that the behavior has access to the actuators while it is being executed. |
+| behaviorList: [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior)[] | The list of [SimpleBehaviors](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior) that constitute this [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior). |
 
 
 # Methods
@@ -57,5 +57,5 @@ while true:
     break
   elif tSpan > 10:
     composedBehavior.resetBehavior()
-```
 composedBehavior.finishBehavior()
+```

@@ -22,7 +22,9 @@ This method commands the LEDs to display a certain color. The color pattern it u
 | green: float | The green component of the color. The expected value is in the range [0,1]. |
 | red: float | The red component of the color. The expected value is in the range [0,1]. |
 | blue: float | The blue component of the color. The expected value is in the range [0,1]. |
-------------------------------------------------
+
+
+# 
 
 ```python 
 setBrightness(brightness): void
@@ -36,7 +38,7 @@ This method commands the LEDs to display the last set color with a certain inten
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | brightness: float | The color brightness. The expected value is in the range [0,1]. |
 
-------------------------------------------------
+# 
 
 # Example
 

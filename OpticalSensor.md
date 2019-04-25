@@ -1,5 +1,3 @@
-# Description
-
 This class allows the extraction of data from the optical sensor, positioned in the bottom of the robot. The optical sensor is recognized in the raspberry OS as a computer mouse. In order for shapes to be recognized this module uses a machine learning module. The location of the optical sensor is depicted by the figure below.
 
 ![OpticalSensor.png](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/OpticalSensor.png)

@@ -20,7 +20,7 @@ This method commands the LEDs to display a certain color. The color pattern it u
 
 ### Parameters
 |Name: expected type| Description|
-|----------------------------------------------|-------------------------------------------------------------------------------------|
+|--------------------------|----------------------------------------------------------------|
 | green: float | The green component of the color. The expected value is in the range [0,1]. |
 | red: float | The red component of the color. The expected value is in the range [0,1]. |
 | blue: float | The blue component of the color. The expected value is in the range [0,1]. |

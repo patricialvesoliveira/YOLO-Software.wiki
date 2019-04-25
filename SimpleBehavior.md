@@ -1,5 +1,3 @@
-# Description
-
 This class represents a behavior using directly the actuators of the robot.
 
 # Constructor and Attributes
@@ -51,6 +49,7 @@ finishBehavior(): void
 ### Description
 This method stops the composed behavior if it is still executing.
 
+# 
 
 # Example
 

@@ -6,13 +6,13 @@ This class allows the extraction of data from the touch sensor, positioned in th
 
 # Constructor and Attributes
 
-## Constructor
+### Constructor
 
 ```python 
 TouchSensor()
 ```
 
-## Attributes
+### Attributes
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|

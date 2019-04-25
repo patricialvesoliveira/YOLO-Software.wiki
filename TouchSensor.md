@@ -25,15 +25,15 @@ TouchSensor()
 ```python 
 update(): void
 ```
-## Description
+### Description
 Updates the attribute state according to the information passed through the raspberry GPIO.
 
-------------------------------------------------
+# 
 
 ```python 
 getState(): TouchState
 ```
-## Description
+### Description
 Getter for the state attribute.
 
 

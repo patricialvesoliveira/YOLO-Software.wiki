@@ -72,6 +72,7 @@ This method orders the `wheelActuator` to direct the robot to a certain point in
 | waypoint: Vector2D | The point for the [WheelActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/WheelActuator) to move the robot.|
 | speed: float | The speed at which the [WheelActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/WheelActuator) moves the robot.|
 
+# 
 
 # Example
 ```python 

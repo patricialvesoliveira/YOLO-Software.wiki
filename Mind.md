@@ -1,16 +1,14 @@
-# Description
-
 `Mind` coordinates the behaviors through the moments of the interaction.
 
 # Constructor and Attributes
 
-## Constructor
+### Constructor
 
 ```python 
 Mind(body, generalProfile, personalityProfile, creativityProfile)
 ```
 
-## Attributes
+### Attributes
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
@@ -37,29 +35,29 @@ Mind(body, generalProfile, personalityProfile, creativityProfile)
 ```python 
 update(): void
 ```
-## Description
+### Description
 This method updates the robot behavior schedule.
 
-------------------------------------------------
+# 
 
 ```python 
 predictShape(pointDataArray): ShapeType
 ```
-## Description
+### Description
 A shape is returned based on the array of points given by the [OpticalSensor](https://github.com/patricialvesoliveira/YOLO-Software/wiki/OpticalSensor) used in the [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body).
 
-## Parameters
+### Parameters
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | pointDataArray: Vector2D[] | The array of points recorded while the robot was moved. |
 
-------------------------------------------------
+# 
 
 ```python 
 resetCurrAndSetNewBehavior(newBehavior): void
 ```
-## Description
+### Description
 Triggers the robot to immediately perform another behavior.
 
 |Name: expected type| Description|

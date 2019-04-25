@@ -1,5 +1,3 @@
-# Description
-
 This class allows the direct manipulation of the robot’s wheel motors. The considered movement space is an uniform grid (depicted by the figure below).
 
 ![WheelActuator.png](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/WheelActuator.png)

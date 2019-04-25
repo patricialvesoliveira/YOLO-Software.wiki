@@ -1,16 +1,14 @@
-# Description
-
 [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) coordinates the actions related to the sensor and actuator classes ([TouchSensor](https://github.com/patricialvesoliveira/YOLO-Software/wiki/TouchSensor) , [OpticalSensor](https://github.com/patricialvesoliveira/YOLO-Software/wiki/OpticalSensor), [LEDActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/LEDActuator), [WheelActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/WheelActuator)).
 
 # Constructor and Attributes
 
-## Constructor
+### Constructor
 
 ```python 
 Body()
 ```
 
-## Attributes
+### Attributes
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
@@ -27,47 +25,47 @@ Body()
 ```python 
 update(): void
 ```
-## Description
+### Description
 This method updates the robot’s sensors and actuators.
 
------------------------------------------------------------------
+# 
 
 ```python 
 setColor(newColor): void
 ```
-## Description
+### Description
 Besides setting the color attribute of Body, this method applies a certain color tone to the robot’s LEDs (using [LEDActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/LEDActuator)).
 
-## Parameters
+### Parameters
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | newColor: Color | The new color tone to apply.|
 
------------------------------------------------------------------
+# 
 
 ```python 
 setBrightness(newBrightness): void
 ```
-## Description
+### Description
 Besides setting the value of the `colorBrightness` attribute, this method applies a certain color brightness to the robot’s LEDs using the `LEDActuator`.
 
-## Parameters
+### Parameters
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | newBrightness: Color | The new brightness to apply.|
 
------------------------------------------------------------------
+# 
 
 
 ```python 
 setWheelMovement(waypoint, speed): void
 ```
-## Description
+### Description
 This method orders the `wheelActuator` to direct the robot to a certain point in space at a certain speed as defined in the [WheelActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/WheelActuator) class.
 
-## Parameters
+### Parameters
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|

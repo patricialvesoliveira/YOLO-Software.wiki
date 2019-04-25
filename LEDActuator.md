@@ -4,9 +4,7 @@ This class allows the direct manipulation of the robot’s crown lights (Depicte
 
 ![LEDActuator.png](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/LEDActuator.png)
 
-# Constructor and Attributes
-
-## Constructor
+# Constructor
 
 ```python 
 LEDActuator()
@@ -17,10 +15,10 @@ LEDActuator()
 ```python 
 setColor(green, red, blue) : void
 ```
-## Description    
+### Description    
 This method commands the LEDs to display a certain color. The color pattern it uses is addictive GRB. GRB is used for code convenience (opposing to RGB) as the LED controller also uses this basic component ordering.
 
-## Parameters
+### Parameters
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | green: float | The green component of the color. The expected value is in the range [0,1]. |
@@ -28,13 +26,14 @@ This method commands the LEDs to display a certain color. The color pattern it u
 | blue: float | The blue component of the color. The expected value is in the range [0,1]. |
 ------------------------------------------------
 
-## ```python 
+```python 
 setBrightness(brightness): void
 ```
-## Description
+
+### Description
 This method commands the LEDs to display the last set color with a certain intensity. 
 
-## Parameters
+### Parameters
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | brightness: float | The color brightness. The expected value is in the range [0,1]. |

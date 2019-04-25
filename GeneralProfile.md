@@ -1,16 +1,14 @@
-# Description
-
 This structure allows the parameterization of some broader behaviors of the robot like how the robot starts and ends an interaction, how it behaves while waiting for user input and how it reacts when being held.
 
 # Constructor and Attributes
 
-## Constructor
+### Constructor
 
 ```python 
 GeneralProfile(name, helloBehavior, goodbyeBehavior, pupeteerBehavior, idleBehavior)
 ```
 
-## Attributes
+### Attributes
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
@@ -20,7 +18,7 @@ GeneralProfile(name, helloBehavior, goodbyeBehavior, pupeteerBehavior, idleBehav
 | pupeteerBehavior: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) | [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) executed while the robot is held. |
 | idleBehavior: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) | [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) executed while the robot waits for events to be triggered. |
 
-## Example
+# Example
 
 ```python 
 bodyColor = Color(rgb=(0.2,0.0,0.0))

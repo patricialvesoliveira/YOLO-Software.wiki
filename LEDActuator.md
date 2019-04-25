@@ -1,5 +1,3 @@
-# Description
-
 This class allows the direct manipulation of the robot’s crown lights (Depicted in the image below).
 
 ![LEDActuator.png](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/LEDActuator.png)

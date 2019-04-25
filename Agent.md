@@ -1,16 +1,14 @@
-# Description
-
 This class is responsible for initializing the robot, given the personality and creativity profiles. Instances of agent automatically generate a [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) instance which can be obtained using `getBodyRef`. Agent encapsulates all the functionalities of our robot and commands it to act through the method `interact`.
 
 # Constructor and Attributes
 
-## Constructor
+### Constructor
 
 ```python 
 Agent(name)
 ```
 
-## Attributes
+### Attributes
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
@@ -28,10 +26,10 @@ Agent(name)
 ```python 
 interact(generalProfile = None, personalityProfile = None, creativityProfile = None): void
 ```
-## Description
+### Description
 This method triggers the beginning of a new interaction.
 
-## Parameters
+### Parameters
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
@@ -42,11 +40,15 @@ This method triggers the beginning of a new interaction.
 | creativityProfile: [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) | Indicates the [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) the robot will use during an interaction.  |
 | creativityProfile: string        | Indicates a [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) preset to be used by the robot during an interaction. The current valid presets include “PUNK”, ”AFFECTIVE”, ”ALOOF”.     |
 
+# 
+
 ```python 
 getBodyRef(): void
 ```
-## Description
+### Description
 This method returns the [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) instance associated to the agent. This instance is necessary when creating new [SimpleBehaviors](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehaviors) and [ComposedBehaviors](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehaviors).
+
+# 
 
 # Example
 

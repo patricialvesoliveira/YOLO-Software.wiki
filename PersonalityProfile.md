@@ -1,16 +1,14 @@
-# Description
-
 This structure allows the parameterization of the behaviours used by the robot when expressing a personality.
 
 # Constructor and Attributes
 
-## Constructor
+### Constructor
 
 ```python 
 PersonalityProfile(name, minimumTouchTimeInSeconds, attentionCallBehavior, attentionCallBehaviorDelayInSeconds, personalityBehaviorList)
 ```
 
-## Attributes
+### Attributes
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
@@ -20,7 +18,7 @@ PersonalityProfile(name, minimumTouchTimeInSeconds, attentionCallBehavior, atten
 | attentionCallBehaviorDelayInSeconds: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) | The time needed to activate an attention call. |
 | personalityBehaviorList: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior)[] | An array with all the possible personality behaviors which can be triggered in the course of an interaction. |
 
-## Example
+# Example
 
 ```python 
 bodyColor = Color(rgb=(0.2,0.0,0.0))

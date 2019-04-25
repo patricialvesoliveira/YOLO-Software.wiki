@@ -1,5 +1,3 @@
-# Description
-
 This class allows the extraction of data from the touch sensor, positioned in the front of the robot (the golden tape depicted in the image below).
 
 ![TouchSensor.png](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/TouchSensor.png)

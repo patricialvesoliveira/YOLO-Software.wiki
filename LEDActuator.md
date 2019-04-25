@@ -28,7 +28,7 @@ This method commands the LEDs to display a certain color. The color pattern it u
 | blue: float | The blue component of the color. The expected value is in the range [0,1]. |
 ------------------------------------------------
 
-```python 
+## ```python 
 setBrightness(brightness): void
 ```
 ## Description

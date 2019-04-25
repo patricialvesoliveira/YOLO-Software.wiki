@@ -1,4 +1,4 @@
-Welcome to the YOLO-Software wiki!
+# Welcome to the YOLO-Software wiki!
 
 This wiki will help the user install, execute and further improve the software which controls the YOLO robots. Therefore, the wiki is divided in two main sections:
 

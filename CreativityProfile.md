@@ -1,9 +1,8 @@
-# Description
 This structure allows the parameterization of the behaviors used by the robot when expressing creativity. this profile takes in account the different moments of the story arc associated with one interaction as well as the different possible shapes that can be identified by the robot while being held.
 
 # Constructor and Attributes
 
-## Constructor
+### Constructor
 
 ```python 
 CreativityProfile(name, 
@@ -12,7 +11,7 @@ climaxTimeInMinutes, climaxBehaviorDict, climaxBehaviorType,
 fallingActionTimeInMinutes, fallingActionBehaviorDict, fallingActionBehaviorType)
 ```
 
-## Attributes
+### Attributes
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
@@ -27,7 +26,7 @@ fallingActionTimeInMinutes, fallingActionBehaviorDict, fallingActionBehaviorType
 | fallingActionBehaviorDict: Dictionary<[ShapeType](https://github.com/patricialvesoliveira/YOLO-Software/wiki/EnumerationsAndConstants), [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior)> | A dictionary containing the mapping between the possible recognized shapes (represented by the enumeration [ShapeType](https://github.com/patricialvesoliveira/YOLO-Software/wiki/EnumerationsAndConstants)) and the [ComposedBehaviors](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) triggered for each shape in the falling action story arc phase. |
 | climaxBehaviorType: [StoryArc](https://github.com/patricialvesoliveira/YOLO-Software/wiki/StoryArc)| The type of behavior selection (represented by the enumeration [StoryArc](https://github.com/patricialvesoliveira/YOLO-Software/wiki/StoryArc)) to be expected in the falling action story arc phase. |
 
-## Example
+# Example
 
 ```python 
 creativitySlowBehaviorDict = {}

@@ -6,13 +6,13 @@ This class allows the direct manipulation of the robot’s wheel motors. The con
 
 # Constructor and Attributes
 
-## Constructor
+### Constructor
 
 ```python 
 WheelActuator()
 ```
 
-## Attributes
+### Attributes
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
@@ -24,26 +24,26 @@ WheelActuator()
 ```python 
 resetPinInput(): void
 ```
-## Description    
+### Description    
 This method resets the attributes of WheelActuator to the original values.
 
-------------------------------------------------
+# 
 
 ```python 
 cleanupGPIOPins(): void
 ```
-## Description
+### Description
 This method allows to safely delete the GPIO connections created when the actuator instance is built.
 
-------------------------------------------------
+# 
 
 ```python 
 moveTo(waypoint, speed): void
 ```
-## Description
+### Description
 This method commands and coordinates the wheel motors so that the robot follows a specific direction. 
 
-## Parameters
+### Parameters
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|

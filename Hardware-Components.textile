@@ -1,6 +1,17 @@
 The hardware components needed to execute the system are:
+
 * Raspberry-Pi Zero W
+![raspberryPi](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/hardware/raspberryPi.png)
+
 * Micro SD Card with an SD adapter, with 16GB or more
+![microSD](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/hardware/microSD.png)
+
 * Mini-HDMI to HDMI adapter
+![hdmiAdapter](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/hardware/hdmiAdapter.png)
+
 * Micro USB charger
+![microUSBCharger](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/hardware/microUSBCharger.png)
+
 * Micro USB male to USB female
+![microUSBMaleToFemale](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/hardware/microUSBMaleToFemale.png)
+

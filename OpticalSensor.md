@@ -27,23 +27,23 @@ OpticalSensor()
 ```python 
 update(): void
 ```
-## Description    
+### Description    
 Updates the attribute `state` according to the information passed through the attribute `opticalSensor`.
 
-------------------------------------------------
+# 
 
 ```python 
 isOpticalSensorConnected(): bool
 ```
-## Description
+### Description
 Checks if the OS recognizes the sensor.
 
-------------------------------------------------
+# 
 
 ```python 
 getCurrentRecognizedShape(): ShapeType
 ```
-## Description
+### Description
 Getter for `opticalShape`.
 
 # Example

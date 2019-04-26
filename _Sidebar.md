@@ -33,4 +33,4 @@
 - [Body Enumerations](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body-Enumerations)
 - [Mind Enumerations](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind-Enumerations)
 
-[**API Examples**](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Examples)
+# [API Examples](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Examples)

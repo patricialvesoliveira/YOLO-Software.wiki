@@ -44,6 +44,8 @@ getCurrentRecognizedShape(): ShapeType
 ### Description
 Getter for `opticalShape`.
 
+# 
+
 # Example
 
 ```python 

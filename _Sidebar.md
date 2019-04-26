@@ -30,7 +30,7 @@
 - [Wheel Actuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/WheelActuator)
 
 **Enumeration and Constants**
-- [Body Related Enumerations](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body-Related-Enumerations)
-- [Mind Related Enumerations](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind-Related-Enumerations)
+- [Body Enumerations](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body-Enumerations)
+- [Mind Enumerations](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind-Enumerations)
 
 [**API Examples**](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Examples)

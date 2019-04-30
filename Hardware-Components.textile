@@ -1,17 +1,11 @@
-The hardware components needed to execute the system are:
+The hardware components needed to execute the system are listed below.
+Linked are examples of the components.
 
-* Raspberry-Pi Zero W
-![raspberryPi](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/hardware/raspberryPi.png)
+* "Raspberry-Pi Zero W":https://www.adafruit.com/product/3400
 
-* Micro SD Card with an SD adapter, with 16GB or more
-![microSD](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/hardware/microSD.png)
+* "Micro SD Card with an SD adapter, with 16GB or more":https://www.amazon.com/SanDisk-microSDHC-Standard-Packaging-SDSQUNC-032G-GN6MA/dp/B010Q57T02
 
-* Mini-HDMI to HDMI adapter
-![hdmiAdapter](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/hardware/hdmiAdapter.png)
+* "Micro USB charger":https://www.amazon.com/AmazonBasics-Male-Micro-Cable-Black/dp/B0711PVX6Z/ref=sr_1_3?keywords=Micro+USB+charger&qid=1556637270&s=gateway&sr=8-3
 
-* Micro USB charger
-![microUSBCharger](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/hardware/microUSBCharger.png)
-
-* Micro USB male to USB female
-![microUSBMaleToFemale](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/hardware/microUSBMaleToFemale.png)
+* "Micro USB male to USB female":https://www.amazon.com/Pack-Micro-USB-2-0-OTG/dp/B01429T42Y/ref=sr_1_17?ie=UTF8&qid=1528131790&sr=8-17&keywords=micro+usb+to+female+usb
 

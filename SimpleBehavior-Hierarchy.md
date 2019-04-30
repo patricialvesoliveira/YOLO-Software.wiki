@@ -1,4 +1,4 @@
-Two child classes [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior) were implemented so that behavior connected to either the [LEDActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/LEDActuator) or [MoveActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/MoveActuator) could be be executed (BlinkBehavior and MoveBehavior). Moreover, several children of each of those classes were built to reproduce specific behaviors. These classes have a similar signature to [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior), but integrate a small arity of specific attributes and produce a specific output. Below is included only their names, signature and description.
+Two child classes [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior) were implemented so that behavior connected to either the [LEDActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/LEDActuator) or [MoveActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/MoveActuator) could be be executed (**BlinkBehavior** and **MoveBehavior**). Moreover, several children of each of those classes were built to reproduce specific behaviors. These classes have a similar signature to [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior), but integrate a small arity of specific attributes and produce a specific output. Below is included only their names, signature and description.
 
 # BlinkBehavior
 
@@ -67,6 +67,96 @@ This method applies a smooth transition between colors considering a certain rat
 
 
 # MoveBehavior
+
+### Constructor
+
+```python 
+MoveBehavior(bodyRef, movementSpeed, movementDirection, maxBehaviorRepetitions, duration)
+```
+
+### Attributes
+
+|Name: expected type| Description|
+|----------------------------------------------|-------------------------------------------------------------------------------------|
+| bodyRef: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) | A reference to the agent's [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) instance.                                                        |
+| movementSpeed: decimal | The speed to which the robot moves. |
+| movementDirection: [MovementDirection](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Behavior-Enumerations) | The brightness of the behavior's blink procedure. |
+| maxBehaviorRepetitions: int | Indicates the [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) the mind will consider during an interaction. |
+| duration: float | The duration of the behavior in seconds. |
+| defaultColor: Color | The color considered when the blink animation ends. |
+
+
+
+## Methods
+
+```python 
+initBehavior(): void
+```
+### Description
+This method initializes the actions associated to the behavior.
+
+
+```python 
+behaviorActions(): void
+```
+### Description
+This method executes the actions associated to the behavior.
+
+
+```python 
+finishBehavior(): void
+```
+### Description
+This method stops the composed behavior if it is still executing.
+
+
+
+```python 
+reversePath(path): Vector2[]
+```
+### Description
+This method reverses a path so that the last waypoint becomes the first and so on.
+
+### Parameters
+|Name: expected type| Description|
+|----------------------------------------------|-------------------------------------------------------------------------------------|
+| path: Vector2[] | The set of waypoints to reverse. |
+
+
+```python 
+followPath(pathLength, nextWaypoint): void
+```
+### Description
+This method instructs the robot to follow a certain set of waypoints sequentially.
+
+
+### Parameters
+|Name: expected type| Description|
+|----------------------------------------------|-------------------------------------------------------------------------------------|
+| pathLength: int | The number of waypoints in the path to follow. |
+
+
+
+```python 
+reachedNewWaypoint(pathLength): bool
+```
+### Description
+This method checks if the robot has reached a certain spacial point.
+
+
+### Parameters
+|Name: expected type| Description|
+|----------------------------------------------|-------------------------------------------------------------------------------------|
+| pathLength: int | The number of waypoints in the path being followed. |
+
+
+
+```python 
+checkForBehaviorEnd(): bool
+```
+### Description
+This method checks if the behavior is over.
+
 
 ## MoveBehavior sub-classes:
 - MoveBehaviorCurved: The robots' motors follow a wavelike path;

@@ -34,6 +34,6 @@
 - [Mind related Enumerations](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind-Enumerations)
 - [Behavior related Enumerations](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Behavior-Enumerations)
 
-# [Machine Learning](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Examples)
+# [Machine Learning (Ankita)](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Examples)
 
 # [API Examples](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Examples)

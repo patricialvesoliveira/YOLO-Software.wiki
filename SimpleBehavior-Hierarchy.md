@@ -1,50 +1,81 @@
 Two child classes [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior) were implemented so that behavior connected to either the [LEDActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/LEDActuator) or [MoveActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/MoveActuator) could be be executed (BlinkBehavior and MoveBehavior). Moreover, several children of each of those classes were built to reproduce specific behaviors. These classes have a similar signature to [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior), but integrate a small arity of specific attributes and produce a specific output. Below is included only their names, signature and description.
 
-#BlinkBehavior
-
-# Constructor and Attributes
+# BlinkBehavior
 
 ### Constructor
 
 ```python 
-BlinkBehavior(bodyRef,repetitions,duration,keepBehaviorSetting)
+BlinkBehavior(bodyRef, blinkColor, brightness, maxBehaviorRepetitions, duration, defaultColor)
 ```
 
 ### Attributes
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
-| name: string                                 | The name given to the agent.                                                        |
-| body: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body)  | The Body of this agent instance.                                                    |
-| mind: [Mind](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind) | The Mind of this agent instance.                                                    |
-| defaultCreativityProfile: [PersonalityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile) | The default [PersonalityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile) to be considered when no other one is parameterized. |
-| defaultGeneralProfile: [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) | The default [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) to be considered when no other one is parameterized.  |
-| defaultGeneralProfile: [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) | The default [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) to be considered when no other one is parameterized.     |
+| bodyRef: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) | A reference to the agent's [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) instance.                                                        |
+| blinkColor: [Color](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Color) | The color of the behavior's blink procedure. |
+| brightness: [ColorBrightness](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Behavior-Enumerations) | The brightness of the behavior's blink procedure. |
+| maxBehaviorRepetitions: int | Indicates the [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) the mind will consider during an interaction. |
+| duration: float | The duration of the behavior in seconds. |
+| defaultColor: Color | The color considered when the blink animation ends. |
 
 
 
-# Methods
+## Methods
 
 ```python 
-interact(generalProfile = None, personalityProfile = None, creativityProfile = None): void
+behaviorActions(): void
 ```
+### Description
+This method executes the actions associated to the behavior.
 
 
+```python 
+finishBehavior(): void
+```
+### Description
+This method stops the composed behavior if it is still executing.
 
-BlinkBehavior sub-classes:
+
+```python 
+checkForBehaviorEnd(): bool
+```
+### Description
+This method checks if the behavior is over.
+
+
+```python 
+lerpColor(percentage: decimal, currentColor: Color, newColor: Color): Color
+```
+### Description
+This method applies a smooth transition between colors considering a certain ratio.
+
+### Parameters
+
+|Name: expected type| Description|
+|----------------------------------------------|-------------------------------------------------------------------------------------|
+| percentage: decimal | The ratio to consider. |
+| currentColor: Color | The lerp's starting color. |
+| newColor: Color | The lerp's ending color. |
+
+## BlinkBehavior sub-classes:
 - BlinkBehaviorEaseIn: The robot's crown lights gradually turn on according to a sin function interpolation;
 - BlinkBehaviorEaseOut: The robot's crown lights gradually turn off according to a sin function interpolation;
 - BlinkBehaviorEaseInOut: The robot's crown lights gradually turn on and then off according to a sin function interpolation;
 - BlinkBehaviorInstant: The robot's crown lights instantly turn on;
 - BlinkBehaviorLinear: The robot's crown lights gradually turn on according to a linear interpolation.
 
-MoveBehavior sub-classes:
+
+# MoveBehavior
+
+## MoveBehavior sub-classes:
 - MoveBehaviorCurved: The robots' motors follow a wavelike path;
 - MoveBehaviorStraight: The robots' motors move the robot in a straight line;
 - MoveBehaviorLoops: The robots' motors follow a looped (curly) path;
 - MoveBehaviorRect: The robots' motors move the robot in a ladder-type path;
 - MoveBehaviorForwardAndBack: The robots' motors make the robot go in a straight line following two opposing directions alternately;
 - MoveBehaviorSpikes: The robots' motors make the robot follow a spiked path.
+
 
 # Example
 

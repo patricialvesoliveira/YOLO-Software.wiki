@@ -9,3 +9,5 @@ Linked are examples of the components.
 
 * "Micro USB male to USB female":https://www.amazon.com/Pack-Micro-USB-2-0-OTG/dp/B01429T42Y/ref=sr_1_17?ie=UTF8&qid=1528131790&sr=8-17&keywords=micro+usb+to+female+usb
 
+* "Router":https://www.amazon.com/TP-Link-N300-Wireless-Wi-Fi-Router-TL-WR841N/dp/B001FWYGJS
+

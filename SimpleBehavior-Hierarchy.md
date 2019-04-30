@@ -59,11 +59,11 @@ This method applies a smooth transition between colors considering a certain rat
 | newColor: Color | The lerp's ending color. |
 
 ## BlinkBehavior sub-classes:
-- BlinkBehaviorEaseIn: The robot's crown lights gradually turn on according to a sin function interpolation;
-- BlinkBehaviorEaseOut: The robot's crown lights gradually turn off according to a sin function interpolation;
-- BlinkBehaviorEaseInOut: The robot's crown lights gradually turn on and then off according to a sin function interpolation;
-- BlinkBehaviorInstant: The robot's crown lights instantly turn on;
-- BlinkBehaviorLinear: The robot's crown lights gradually turn on according to a linear interpolation.
+- **BlinkBehaviorEaseIn**: The robot's crown lights gradually turn on according to a sin function interpolation;
+- **BlinkBehaviorEaseOut**: The robot's crown lights gradually turn off according to a sin function interpolation;
+- **BlinkBehaviorEaseInOut**: The robot's crown lights gradually turn on and then off according to a sin function interpolation;
+- **BlinkBehaviorInstant**: The robot's crown lights instantly turn on;
+- **BlinkBehaviorLinear**: The robot's crown lights gradually turn on according to a linear interpolation.
 
 
 # MoveBehavior
@@ -159,12 +159,12 @@ This method checks if the behavior is over.
 
 
 ## MoveBehavior sub-classes:
-- MoveBehaviorCurved: The robots' motors follow a wavelike path;
-- MoveBehaviorStraight: The robots' motors move the robot in a straight line;
-- MoveBehaviorLoops: The robots' motors follow a looped (curly) path;
-- MoveBehaviorRect: The robots' motors move the robot in a ladder-type path;
-- MoveBehaviorForwardAndBack: The robots' motors make the robot go in a straight line following two opposing directions alternately;
-- MoveBehaviorSpikes: The robots' motors make the robot follow a spiked path.
+- **MoveBehaviorCurved**: The robots' motors follow a wavelike path;
+- **MoveBehaviorStraight**: The robots' motors move the robot in a straight line;
+- **MoveBehaviorLoops**: The robots' motors follow a looped (curly) path;
+- **MoveBehaviorRect**: The robots' motors move the robot in a ladder-type path;
+- **MoveBehaviorForwardAndBack**: The robots' motors make the robot go in a straight line following two opposing directions alternately;
+- **MoveBehaviorSpikes**: The robots' motors make the robot follow a spiked path.
 
 
 # Example

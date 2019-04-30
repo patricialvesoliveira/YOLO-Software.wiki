@@ -1,14 +1,3 @@
-| ShapeType |
-| ---------- |
-| NONE = 0 |
-| SPIKES = 1 |
-| CURVED = 2 |
-| LOOPS = 3 |
-| STRAIGHT = 4 |
-| RECT = 5 |
-| CIRCLE = 5 |
-| FORWARD_AND_BACK = 5 |
-
 | StoryArc |
 | ---------- |
 | NONE = 0 |
@@ -16,10 +5,8 @@
 | CLIMAX = 2 |
 | FALLING_ACTION = 2 |
 
-| MovementDirection |
+| StoryArcBehaviorType |
 | ---------- |
 | NONE = 0 |
-| FORWARD = 1 |
-| REVERSE = 2 |
-| ALTERNATING = 3 |
-
+| MIRROR = 1 |
+| CONTRAST = 2 |

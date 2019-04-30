@@ -9,19 +9,10 @@
 | CIRCLE = 5 |
 | FORWARD_AND_BACK = 5 |
 
-| StoryArc |
+| MovementDirection |
 | ---------- |
 | NONE = 0 |
-| RISING_ACTION = 1 |
-| CLIMAX = 2 |
-| FALLING_ACTION = 2 |
-
-
-
-| ShapeSpeed |
-| ---------- |
-| NONE = 0 |
-| RISING_ACTION = 1 |
-| CLIMAX = 2 |
-| FALLING_ACTION = 2 |
+| FORWARD = 1 |
+| REVERSE = 2 |
+| ALTERNATING = 3 |
 

@@ -1,6 +1,9 @@
+## PersonalityProfile Presets
+
 Three presets were developed for the PersonaliyProfile classes: "AFFECTIVE", "PUNK" and "ALOOF".
 
 The "AFFECTIVE" preset includes the following behaviors:
+
 | Behavior Name                         | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
 | Affective Idle           | \[1.0,0.55,0.0\] (yellow) | Medium     | Ease in-out | 2       | 1    | \-     | \-         | \-          | \-      | \-   |
@@ -11,6 +14,7 @@ The "AFFECTIVE" preset includes the following behaviors:
 
 
 The "PUNK" preset includes the following behaviors:
+
 | Behavior Name                         | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
 | Punk Idle                | \[0.5,0.0,0.5\] (purple)  | High       | Ease in out | 2       | 1    | \-     | \-         | \-          | \-      | \-   |
@@ -21,6 +25,7 @@ The "PUNK" preset includes the following behaviors:
 
 
 The "ALOOF" preset includes the following behaviors:
+
 | Behavior Name                         | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
 | Aloof Idle           | \[0.0,1.0,0.0\] (green)     | Low        | Ease in-out | 7       | 1    | \-                   | \-         | \-        | \-      | \-   |
@@ -30,8 +35,10 @@ The "ALOOF" preset includes the following behaviors:
 | Aloof Personality3   | \[0.0,0.0,0.1\] (dark blue) | Low        | Ease in-out | 8       | 1    | \-                   | \-         | \-        | \-      | \-   |
 
 
+## GeneralProfile Preset
 
 A general preset was also developed. It includes the following behaviors:
+
 | Hello                | \[1.0,1.0,1.0\] (white)     | Medium     | Ease in-out | 1       | 3    | \-                   | \-         | \-        | \-      | \-   |
 | Slow Mirror          | \-                          | \-         | \-          | \-      | \-   | Curr. Rec. Shape     | 30         | Forward   | 2       | 3.5  |
 | Fast Contrast        | \-                          | \-         | \-          | \-      | \-   | Not Curr. Rec. Shape | 95         | Forward   | 2       | 1.5  |

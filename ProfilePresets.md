@@ -1,3 +1,14 @@
+## GeneralProfile Preset
+
+A general preset was also developed. It includes the following behaviors:
+
+| Behavior Name                         | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
+| :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
+| Hello                | \[1.0,1.0,1.0\] (white)     | Medium     | Ease in | 1       | 3    | \-                   | \-         | \-        | \-      | \-   |
+| GoodBye   | \[1.0,1.0,1.0\] (white)     | Medium     | Ease out | 1       | 3    | \-                   | \-         | \-        | \-      | \-   |
+| Puppeteer  | \[1.0,1.0,1.0\] (white)     | Medium     | Instant | 1       | 1 (performed as long as held)   | \-                   | \-         | \-        | \-      | \-   |
+
+
 ## PersonalityProfile Presets
 
 Three presets were developed for the PersonaliyProfile classes: "AFFECTIVE", "PUNK" and "ALOOF".
@@ -46,12 +57,4 @@ One creativity preset was developed, which includes slow mirror and fast contras
 
 
 
-## GeneralProfile Preset
 
-A general preset was also developed. It includes the following behaviors:
-
-| Behavior Name                         | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
-| :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
-| Hello                | \[1.0,1.0,1.0\] (white)     | Medium     | Ease in | 1       | 3    | \-                   | \-         | \-        | \-      | \-   |
-| GoodBye   | \[1.0,1.0,1.0\] (white)     | Medium     | Ease out | 1       | 3    | \-                   | \-         | \-        | \-      | \-   |
-| Puppeteer  | \[1.0,1.0,1.0\] (white)     | Medium     | Instant | 1       | 1 (performed as long as held)   | \-                   | \-         | \-        | \-      | \-   |

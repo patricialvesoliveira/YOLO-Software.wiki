@@ -35,10 +35,20 @@ The "ALOOF" preset includes the following behaviors:
 | Aloof Personality3   | \[0.0,0.0,0.1\] (dark blue) | Low        | Ease in-out | 8       | 1    | \-                   | \-         | \-        | \-      | \-   |
 
 
+## CreativityProfile Presets
+
+| Behavior Name                         | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
+| :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
+
+
+
+
 ## GeneralProfile Preset
 
 A general preset was also developed. It includes the following behaviors:
 
+| Behavior Name                         | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
+| :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
 | Hello                | \[1.0,1.0,1.0\] (white)     | Medium     | Ease in-out | 1       | 3    | \-                   | \-         | \-        | \-      | \-   |
 | Slow Mirror          | \-                          | \-         | \-          | \-      | \-   | Curr. Rec. Shape     | 30         | Forward   | 2       | 3.5  |
 | Fast Contrast        | \-                          | \-         | \-          | \-      | \-   | Not Curr. Rec. Shape | 95         | Forward   | 2       | 1.5  |

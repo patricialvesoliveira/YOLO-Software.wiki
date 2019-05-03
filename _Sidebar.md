@@ -30,9 +30,7 @@
 - [Wheel Actuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/WheelActuator)
 
 **Enumeration**
-- [Body related Enumerations](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body-Enumerations)
 - [Mind related Enumerations](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind-Enumerations)
-- [Behavior related Enumerations](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Behavior-Enumerations)
 
 # [Machine Learning (Ankita)](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Examples)
 

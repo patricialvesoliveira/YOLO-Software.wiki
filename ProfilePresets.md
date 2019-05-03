@@ -37,9 +37,12 @@ The "ALOOF" preset includes the following behaviors:
 
 ## CreativityProfile Presets
 
+One creativity preset was developed, which includes slow mirror and fast contrast behaviors for all shapes. those behaviors are scheduled differently when the robot enters the different phases of an interaction (as represented in the enumeration [StoryArc](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind-Related-Enumerations)). In the rising and falling action, it performs slow mirror movements and in the climax it resorts to fast contrast movements.
+
 | Behavior Name                         | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
-
+| Slow Mirror          | \-                          | \-         | \-          | \-      | \-   | Curr. Rec. Shape     | 30         | Forward   | 2       | 3.5  |
+| Fast Contrast        | \-                          | \-         | \-          | \-      | \-   | Not Curr. Rec. Shape | 95         | Forward   | 2       | 1.5  |
 
 
 
@@ -49,6 +52,6 @@ A general preset was also developed. It includes the following behaviors:
 
 | Behavior Name                         | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
-| Hello                | \[1.0,1.0,1.0\] (white)     | Medium     | Ease in-out | 1       | 3    | \-                   | \-         | \-        | \-      | \-   |
-| Slow Mirror          | \-                          | \-         | \-          | \-      | \-   | Curr. Rec. Shape     | 30         | Forward   | 2       | 3.5  |
-| Fast Contrast        | \-                          | \-         | \-          | \-      | \-   | Not Curr. Rec. Shape | 95         | Forward   | 2       | 1.5  |
+| Hello                | \[1.0,1.0,1.0\] (white)     | Medium     | Ease in | 1       | 3    | \-                   | \-         | \-        | \-      | \-   |
+| GoodBye   | \[1.0,1.0,1.0\] (white)     | Medium     | Ease out | 1       | 3    | \-                   | \-         | \-        | \-      | \-   |
+| Puppeteer  | \[1.0,1.0,1.0\] (white)     | Medium     | Instant | 1       | 1 (performed as long as held)   | \-                   | \-         | \-        | \-      | \-   |

@@ -26,6 +26,19 @@ fallingActionTimeInMinutes, fallingActionBehaviorDict, fallingActionBehaviorType
 | fallingActionBehaviorDict: Dictionary<[ShapeType](https://github.com/patricialvesoliveira/YOLO-Software/wiki/EnumerationsAndConstants), [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior)> | A dictionary containing the mapping between the possible recognized shapes (represented by the enumeration [ShapeType](https://github.com/patricialvesoliveira/YOLO-Software/wiki/EnumerationsAndConstants)) and the [ComposedBehaviors](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) triggered for each shape in the falling action story arc phase. |
 | climaxBehaviorType: [StoryArc](https://github.com/patricialvesoliveira/YOLO-Software/wiki/StoryArc)| The type of behavior selection (represented by the enumeration [StoryArc](https://github.com/patricialvesoliveira/YOLO-Software/wiki/StoryArc)) to be expected in the falling action story arc phase. |
 
+
+## Default CreativityProfile
+
+
+When no CreativityProfile is parameterized and passed to the agent, one is generated automatically.
+The default CreativityProfile includes slow mirror and fast contrast behaviors for all shapes. those behaviors are scheduled differently when the robot enters the different phases of an interaction (as represented in the enumeration [StoryArc](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind-Related-Enumerations)). In the rising and falling action, it performs slow mirror movements and in the climax it resorts to fast contrast movements.
+
+| Behavior Name                         | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
+| :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
+| Slow Mirror          | \-                          | \-         | \-          | \-      | \-   | Curr. Rec. Shape     | 30         | Forward   | 2       | 3.5  |
+| Fast Contrast        | \-                          | \-         | \-          | \-      | \-   | Not Curr. Rec. Shape | 95         | Forward   | 2       | 1.5  |
+
+
 # Example
 
 ```python 

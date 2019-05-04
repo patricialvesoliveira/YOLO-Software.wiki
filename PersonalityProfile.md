@@ -21,7 +21,7 @@ PersonalityProfile(name, minimumTouchTimeInSeconds, attentionCallBehavior, atten
 
 # Default PersonalityProfile
 
-The current default personality profile corresponds to an empty behavior.
+The current default PersonalityProfile corresponds to an empty behavior.
 
 # PersonalityProfile Presets
 

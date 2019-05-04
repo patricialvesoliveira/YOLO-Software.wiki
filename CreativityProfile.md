@@ -27,7 +27,7 @@ fallingActionTimeInMinutes, fallingActionBehaviorDict, fallingActionBehaviorType
 | climaxBehaviorType: [StoryArc](https://github.com/patricialvesoliveira/YOLO-Software/wiki/StoryArc)| The type of behavior selection (represented by the enumeration [StoryArc](https://github.com/patricialvesoliveira/YOLO-Software/wiki/StoryArc)) to be expected in the falling action story arc phase. |
 
 
-## Default CreativityProfile
+# Default CreativityProfile
 
 
 When no CreativityProfile is parameterized and passed to the agent, one is generated automatically.

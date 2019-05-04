@@ -34,3 +34,14 @@ idleBehavior = ComposedBehavior(bodyRef, behaviorList)
     
 customGeneralProfile = GeneralProfile("CustomGeneral", helloBehavior, goodbyeBehavior, puppeteerBehavior, idleBehavior)
 ```
+
+
+# Default Behaviour
+
+When no general profile is parameterized and passed to the agent, one is generated automatically. It includes the following behaviors:
+
+| Behavior Name                         | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
+| :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
+| Hello                | \[1.0,1.0,1.0\] (white)     | Medium     | Ease in | 1       | 3    | \-                   | \-         | \-        | \-      | \-   |
+| GoodBye   | \[1.0,1.0,1.0\] (white)     | Medium     | Ease out | 1       | 3    | \-                   | \-         | \-        | \-      | \-   |
+| Puppeteer  | \[1.0,1.0,1.0\] (white)     | Medium     | Instant | 1       | 1 (performed as long as held)   | \-                   | \-         | \-        | \-      | \-   |

@@ -19,7 +19,7 @@ GeneralProfile(name, helloBehavior, goodbyeBehavior, pupeteerBehavior, idleBehav
 | idleBehavior: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) | [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) executed while the robot waits for events to be triggered. |
 
 
-# Default Behaviour
+# Default Profile
 
 When no general profile is parameterized and passed to the agent, one is generated automatically. It includes the following behaviors:
 

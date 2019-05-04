@@ -31,7 +31,13 @@ fallingActionTimeInMinutes, fallingActionBehaviorDict, fallingActionBehaviorType
 
 
 When no CreativityProfile is parameterized and passed to the agent, one is generated automatically.
-The default CreativityProfile includes slow mirror and fast contrast behaviors for all shapes. those behaviors are scheduled differently when the robot enters the different phases of an interaction (as represented in the enumeration [StoryArc](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind-Related-Enumerations)). In the rising and falling action, it performs slow mirror movements and in the climax it resorts to fast contrast movements.
+The default profile does not include any behavior.
+
+
+# CreativityProfile Presets
+
+A concrete parameterization is used when one of three presets are used: "AFFECTIVE", "PUNK" and "ALOOF".
+CreativityProfile includes slow mirror and fast contrast behaviors for all shapes. those behaviors are scheduled differently when the robot enters the different phases of an interaction (as represented in the enumeration [StoryArc](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind-Related-Enumerations)). In the rising and falling action, it performs slow mirror movements and in the climax it resorts to fast contrast movements.
 
 | Behavior Name                         | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |

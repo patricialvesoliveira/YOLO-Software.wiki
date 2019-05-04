@@ -16,7 +16,6 @@
 - [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile)
 - [PersonalityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile)
 - [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile)
-- [ProfilePresets](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ProfilePresets)
 
 **Behavior Classes**
 - [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior)

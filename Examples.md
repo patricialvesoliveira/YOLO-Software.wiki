@@ -58,7 +58,7 @@ agent.interact(personalityProfile = barbiePersonalityProfile, generalProfile=bar
 ```
 
 
-### Mickey Character Example
+### Mickey Character Example:
 
 ```python
 import sys
@@ -126,7 +126,7 @@ mickeyCreativityProfile = CreativityProfile("MickeyCreative",
 agent.interact(personalityProfile = mickeyPersonalityProfile, generalProfile=mickeyGeneralProfile, creativityProfile = mickeyCreativityProfile)
 ```
 
-### Bugs Bunny Character Example
+### Bugs Bunny Character Example:
 
 ```python
 import sys

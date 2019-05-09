@@ -23,7 +23,7 @@
 
 | Behavior | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
-| Creativity behavior for Rising Action | \[1.0,0.0,0.0\] (red)     | High | Ease in-out | 1       | 3     | Loops  | 30         | Forward   | 2       | 1.5  |
+| Creativity behavior for Rising Action | \[1.0,0.0,0.0\] (red)     | High | Ease in-out | 3.0       | 1     | Loops  | 30         | Forward   | 2       | 1.5  |
 
 
 ### Implementation:

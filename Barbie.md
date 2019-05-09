@@ -4,17 +4,17 @@
 
 | Behavior | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
-| Hello                | \[1.0,0.4,0.6\] (pink)     | High | Ease in | 1       | 3    | \-                   | \-         | \-        | \-      | \-   |
-| GoodBye   | \[1.0,0.4,0.6\] (pink)     | High | Ease out | 1       | 3    | \-                   | \-         | \-        | \-      | \-   |
-| Puppeteer  | \[1.0,0.4,0.6\] (pink)     | High | Instant | 1       | (performed as long as held)  | \-                   | \-         | \-        | \-      | \-   |
-| Idle | \[1.0,0.4,0.6\] (pink)     | High | Ease in-out | 1   | 2  | \-                   | \-         | \-        | \-      | \-   |
+| Hello                | \[1.0,0.4,0.6\] (pink)     | High | Ease in | 3.0  | 1    | \-                   | \-         | \-        | \-      | \-   |
+| GoodBye   | \[1.0,0.4,0.6\] (pink)     | High | Ease out | 3.0  | 1    | \-                   | \-         | \-        | \-      | \-   |
+| Puppeteer  | \[1.0,0.4,0.6\] (pink)     | High | Instant | (performed as long as held) | 1  | \-                   | \-         | \-        | \-      | \-   |
+| Idle | \[1.0,0.4,0.6\] (pink)     | High | Ease in-out | 2.0  | 1  | \-                   | \-         | \-        | \-      | \-   |
 
 ### PersonalityProfile:
 
 | Behavior | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
-| Attention Call | \[1.0,0.4,0.6\] (pink)     | High | Ease out | 3       | 1    | \-                   | \-         | \-        | \-      | \-   |
-| Personality 1   | \[1.0,0.4,0.6\] (pink) | High | Ease in-out    | 1       | 4.5    | Circle | 90      | Forward     | 3       | 1.5   |
+| Attention Call | \[1.0,0.4,0.6\] (pink)     | High | Ease out | 3.0  | 1    | \-                   | \-         | \-        | \-      | \-   |
+| Personality 1   | \[1.0,0.4,0.6\] (pink) | High | Ease in-out    | 4.5  | 1    | Circle | 90      | Forward     | 3       | 1.5   |
 
 
 
@@ -22,7 +22,7 @@
 
 | Behavior | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
-| Generic Creativity behavior | \[1.0,0.4,0.6\] (pink)     | High | Ease in | 1       | 3     | Curr. Rec. Shape (Mirror)   | 30         | Forward   | 2       | 3.5  |
+| Generic Creativity behavior | \[1.0,0.4,0.6\] (pink)     | High | Ease in | 3.0  | 1     | Curr. Rec. Shape (Mirror)   | 30         | Forward   | 2       | 3.5  |
 
 
 ### Implementation:

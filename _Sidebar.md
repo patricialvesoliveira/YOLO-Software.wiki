@@ -35,4 +35,8 @@
 **Machine Learning (Ankita)**
 - [Description of used algorithm?](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Machine-Learning)
 - [Code references?](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Machine-Learning)
+
 # [Examples](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Examples)
+- [Barbie](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Barbie)
+- [Mickey](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mickey)
+- [Bugs Bunny](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Bugs Bunny)

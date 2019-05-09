@@ -7,7 +7,7 @@
 | Hello                | \[0.0,1.0,0.0\](green)     | Low | Ease in-out | 3.0      | 2    | \-                   | \-         | \-        | \-      | \-   |
 | GoodBye   | \[0.0,1.0,0.0\](green)     | Low | Ease in-out | 3.0       | 2    | \-                   | \-         | \-        | \-      | \-   |
 | Puppeteer  | \[0.05,0.05,0.05\](grey)    | Low | Ease in-out | 1.0      | (performed as long as held)  | \-                   | \-         | \-        | \-      | \-   |
-| Idle | \[0.05,0.05,0.05\](grey)  ->  \[0.0,1.0,0.4\](orange)   | High | Ease in-out | 2.0   | 4  | \-                   | \-         | \-        | \-      | \-   |
+| Idle | \[0.05,0.05,0.05\](grey)  (finishing color: \[0.0,1.0,0.4\](orange) )   | High | Ease in-out | 2.0   | 4  | \-                   | \-         | \-        | \-      | \-   |
 
 ### PersonalityProfile:
 

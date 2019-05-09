@@ -66,7 +66,6 @@ personalityBehavior2 = ComposedBehavior(bodyRef, behaviorList)
 personalityBehaviorList = []
 personalityBehaviorList.append(personalityBehavior1)
 personalityBehaviorList.append(personalityBehavior2)
-personalityBehaviorList.append(personalityBehavior3)
 
 mickeyPersonalityProfile = PersonalityProfile("MickeyPersonality", 1.0, attentionCallBehavior, 30.0, personalityBehaviorList)
 

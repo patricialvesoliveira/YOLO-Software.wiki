@@ -4,19 +4,19 @@
 
 | Behavior | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
-| Hello                | \[1.0,0.0,0.0\] (red)     | High | Ease in | 1       | 3    | \-                   | \-         | \-        | \-      | \-   |
-| GoodBye   | \[1.0,0.0,0.0\] (red)      | High | Ease out | 1       | 3    | \-                   | \-         | \-        | \-      | \-   |
-| Puppeteer  | \[1.0,0.0,0.0\] (red)      | High | Instant | 1       | (performed as long as held)  | \-                   | \-         | \-        | \-      | \-   |
-| Idle | \[1.0,0.0,0.0\] (red)      | High | Ease in-out | 1   | 2  | \-                   | \-         | \-        | \-      | \-   |
+| Hello                | \[1.0,0.0,0.0\] (red)     | High | Ease in | 3.0       | 1    | \-                   | \-         | \-        | \-      | \-   |
+| GoodBye   | \[1.0,0.0,0.0\] (red)      | High | Ease out | 3.0       | 1     | \-                   | \-         | \-        | \-      | \-   |
+| Puppeteer  | \[1.0,0.0,0.0\] (red)      | High | Instant | (performed as long as held) | 1 | \-                   | \-         | \-        | \-      | \-   |
+| Idle | \[1.0,0.0,0.0\] (red)      | High | Ease in-out | 2.0       | 1   | \-                   | \-         | \-        | \-      | \-   |
 
 ### PersonalityProfile:
 
 | Behavior | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
-| Attention Call | \[1.0,0.0,0.0\] (red) | High | Ease out | 3       | 3    | \-                   | \-         | \-        | \-      | \-   |
-| Personality 1   | \[1.0,0.0,0.0\] (red)  | High | Ease in-out    | 1       | 4.5    | Circle | 90      | Forward     | 3       | 1.5   |
-| Personality 2   | \[1.0,0.0,0.0\] (red)  | High | Ease in-out    | 1       | 4.5    | Circle | 90      | Forward     | 3       | 1.5   |
-| Personality 3   | \[1.0,0.0,0.0\] (red)  | High | Ease in-out    | 1       | 3    | - | - | - | - | - |
+| Attention Call | \[1.0,0.0,0.0\] (red) | High | Ease out | 3.0       | 3    | \-                   | \-         | \-        | \-      | \-   |
+| Personality 1   | \[1.0,0.0,0.0\] (red)  | High | Ease in-out    | 4.5  | 1  | Circle | 90      | Forward     | 3       | 1.5   |
+| Personality 2   | \[1.0,0.0,0.0\] (red)  | High | Ease in-out    | 4.5  | 1    | Circle | 90      | Forward     | 3       | 1.5   |
+| Personality 3   | \[1.0,0.0,0.0\] (red)  | High | Ease in-out    | 3.0       | 1    | - | - | - | - | - |
 
 
 ### CreativityProfile:

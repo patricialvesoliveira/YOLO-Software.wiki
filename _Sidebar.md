@@ -32,6 +32,7 @@
 **Enumeration**
 - [Mind related Enumerations](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind-Enumerations)
 
-[**Machine Learning (Ankita)**](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Machine-Learning)
-
+**Machine Learning (Ankita)**
+- [Description of used algorithm?](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Machine-Learning)
+- [Code references?](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Machine-Learning)
 # [Examples](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Examples)

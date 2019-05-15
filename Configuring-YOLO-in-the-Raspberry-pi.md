@@ -1,6 +1,6 @@
 Now that the Raspberry Pi is configured, the project code along with some additional imported libraries must be installed. As our software was developed in Python (v 2.7), the code and packages can be easily installed the following way:
 
-1. Connect to the Raspberry Pi through SSH (using its IP address) and copy to it the project files. The project files are available in [GitHub](https://github.com/patricialvesoliveira/YOLO-Software). To directly connect to the Pi through SSH in Windows, programs such as PUTTY can be used. A PUTTY screenshot is provided below. In addition, WinSCP can be used to easily transfer the files through SSH.
+1. Connect to the Raspberry Pi through SSH (using its IP address). Its IP address can be checked for example in the MAC Bindings section of the router administration console. To directly connect to the Pi through SSH in Windows, programs such as PUTTY can be used. A PUTTY screenshot is provided below. In addition, WinSCP can be used to easily transfer the files through SSH.
 
 ![PUTTYScreenshot](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/PUTTYScreenshot.png)
 
@@ -50,4 +50,10 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
    sudo scons;
    cd python;
    sudo python setup.py install;
+```
+
+9. Clone the YOLO project to the device. The project files are available in [GitHub](https://github.com/patricialvesoliveira/YOLO-Software).
+
+```bash
+   git clone https://github.com/patricialvesoliveira/YOLO-Software.git;
 ```

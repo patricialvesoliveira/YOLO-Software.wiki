@@ -57,3 +57,9 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
 ```bash
    git clone https://github.com/patricialvesoliveira/YOLO-Software.git;
 ```
+
+10. Congratulations! You are ready to use our API, namely to create your own characters. The next wiki sections (
+[API Documentation](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Documentation) 
+and
+[Examples](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Examples) 
+) detail our API's modules and present some example characters.

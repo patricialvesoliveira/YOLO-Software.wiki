@@ -20,7 +20,7 @@ network={
          psk="<your network password>"
 }
 ```
-, where &lt;your country code&gt; should be replaced with the code of the user's country (for example _PT_ for Portuguese users or _USA_ for North American users); &lt;some network name&gt; should be replaced with the key for the network where the robot is going to be connected and &lt;some network password&gt; should be replaced with the password for the network where the robot is going to be connected;
+, where &lt;your country code&gt; should be replaced with the code of the user's country (for example _PT_ for Portuguese users or _USA_ for North American users); &lt;some network name&gt; should be replaced with the WPA-PSK key for the network where the robot is going to be connected and &lt;some network password&gt; should be replaced with the password for the network where the robot is going to be connected; The default key and password of the network can be found in the router.
 
 3. Depending on the network, it might be necessary to assign a static IP to the Raspberry pi, which requires adding these lines to the OS file _etc/dhcpcd.conf_. **This step is optional**:
 ```bash

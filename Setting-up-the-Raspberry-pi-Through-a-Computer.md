@@ -14,13 +14,13 @@ country=<your country code>
 
 # home network; allow all valid ciphers
 network={
-         ssid="<some network name>"
+         ssid="<your network name>"
        	 scan_ssid=1
          key_mgmt=WPA-PSK
-         psk="<some network password>"
+         psk="<your network password>"
 }
 ```
-, where <your country code> should be replaced with the code of the user's country (for example _PT_ for Portuguese users or _USA_ for North American users); <some network name> should be replaced with the key for the network where the robot is going to be connected and <some network password> should be replaced with the password for the network where the robot is going to be connected;
+, where &lt;your country code&gt; should be replaced with the code of the user's country (for example _PT_ for Portuguese users or _USA_ for North American users); &lt;some network name&gt; should be replaced with the key for the network where the robot is going to be connected and &lt;some network password&gt; should be replaced with the password for the network where the robot is going to be connected;
 
 3. Depending on the network, it might be necessary to assign a static IP to the Raspberry pi, which requires adding these lines to the OS file _etc/dhcpcd.conf_. **This step is optional**:
 ```bash
@@ -29,5 +29,6 @@ static ip_address= <static ip address>
 static routers= <router address>
 static domain_name_servers= <dns address>
 ```
+, where &lt;static ip address&gt; should be replaced with the ip adress you would like the robot to have; &lt;router address&gt; should be replaced with the address of the router and &lt;dns address&gt; should be replaced with the address of the domain name server you want to use. For example, google's DNS ips are 8.8.8.8 and 8.8.4.4 according to [this support page](https://developers.google.com/speed/public-dns/docs/using).
 
 

@@ -56,14 +56,14 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
    sudo python setup.py install;
 ```
 
-9. Go back to your `home` sub-directory. Clone the YOLO project to the device. The project files are available in [GitHub](https://github.com/patricialvesoliveira/YOLO-Software).
+11. Go back to your `home` sub-directory. Clone the YOLO project to the device. The project files are available in [GitHub](https://github.com/patricialvesoliveira/YOLO-Software).
 
 ```bash
    cd ../..
    git clone https://github.com/patricialvesoliveira/YOLO-Software.git
 ```
 
-10. Enter the `Examples` directory and execute one of the provided API use cases: 
+12. Enter the `Examples` directory and execute one of the provided API use cases: 
 ```bash
    cd home/YOLO-Software/Examples
    sudo python exampleBarbie.py

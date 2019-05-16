@@ -4,13 +4,13 @@ In order to set up the Raspberry Pi, some steps must be followed:
    - Plug the SD card and format it if not recognized. The formatting of the card can be done using the file explorer in Windows or the disk management utilities present in MAC or linux distributions such as Ubuntu;
    - Install Raspbian into the card using a flashing tool such as [Balena Etcher](https://www.balena.io/etcher/). Follow the in-tool guide in the process.
 
-2. Create a blank file called ssh (no extension) and save it to the root of the MicroSD card with the flashed image. Then, create a _wpa_supplicant.conf_ file which allows the raspberry to connect to a wifi network when it turns on (The user MUST PAY CLOSE ATTENTION for different encodings in this file as it cannot be loaded after been open with certain tools like the Apple notepad. Sublime Text is a valid option to consider for editing text while executing the current and following steps). The _wpa_supplicant.conf_ file (depends but usually) contains:
+2. Create a blank file called ssh (no extension) and save it to the root of the MicroSD card with the flashed image. Then, create a _wpa_supplicant.conf_ file which allows the raspberry to connect to a wifi network when it turns on (The user MUST PAY CLOSE ATTENTION for different encodings in this file as it cannot be loaded after been open with certain tools like the Apple notepad. Sublime Text is a valid option to consider for editing text while executing the current and following steps). The _wpa_supplicant.conf_ file can be set as:
 
 ```bash
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP
     =netdev
 update_config=1
-country=yourcountrycode
+country=<your country code>
 
 # home network; allow all valid ciphers
 network={
@@ -20,6 +20,8 @@ network={
          psk="<some network password>"
 }
 ```
+, where <your country code> should be replaced with the code of the user's country (for example _PT_ for Portuguese users or _USA_ for North American users); <some network name> should be replaced with the key for the network where the robot is going to be connected and <some network password> should be replaced with the password for the network where the robot is going to be connected;
+
 3. Depending on the network, it might be necessary to assign a static IP to the Raspberry pi, which requires adding these lines to the OS file _etc/dhcpcd.conf_. **This step is optional**:
 ```bash
 interface wlan0

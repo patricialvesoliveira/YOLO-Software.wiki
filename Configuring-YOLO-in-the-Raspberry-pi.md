@@ -68,7 +68,7 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
    cd home/YOLO-Software/Examples
    sudo python exampleBarbie.py
 ```
-**If no error is detected, Congratulations!You are ready to use our API, namely to create your own characters**. The next wiki sections (
+**If no error is detected, Congratulations! You are ready to use our API, namely to create your own characters**. The next wiki sections (
 [API Documentation](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Documentation) 
 and
 [Examples](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Examples) 

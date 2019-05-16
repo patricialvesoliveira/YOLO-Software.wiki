@@ -1,47 +1,51 @@
 Now that the Raspberry Pi is configured, the project code along with some additional imported libraries must be installed. As our software was developed in Python (v 2.7), the code and packages can be easily installed the following way:
 
-1. Connect to the Raspberry Pi through SSH (using its IP address). Its IP address can be checked for example in the MAC Bindings section of the router administration console. To directly connect to the Pi through SSH in Windows, programs such as PUTTY can be used. A PUTTY screenshot is provided below. In addition, WinSCP can be used to easily transfer the files through SSH.
+1. Connect the power USB cable of the robot to either a computer or a power bank. Let it automatically boot and connect to the Wi-Fi network . A good indicator that the robot is on is that the raspberry green light stops rapidly blinking;
+
+2. If part 4. of the previous step was not done, the user needs to get the IP address of the robot. This can be done through the router's administration console, more specifically checking its ARP list.
+
+3. Connect to the Raspberry Pi through SSH (using its IP address). This can be done in the terminal, if using either Macintosh or a Linux distribution. To directly connect to the Pi through SSH in Windows, programs such as [PUTTY](https://www.putty.org/) can be used. A PUTTY screenshot is provided below. In addition, the [Sublime Text](https://www.sublimetext.com/) plug-in [Sublime SFTP](https://wbond.net/sublime_packages/sftp) can be used to easily transfer and edit the files through SSH.
 
 ![PUTTYScreenshot](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/PUTTYScreenshot.png)
 
-2. Expand your filesystem to include all available space on your Micro-SD card by executing the command 
+4. Expand your filesystem to include all available space on your Micro-SD card by executing the command 
 ```bash
    sudo raspi-config;
 ``` 
 and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry should be rebooted;
 
-3. Update and upgrade the OS to the latest version:
+5. Update and upgrade the OS to the latest version:
 
 ```bash
    sudo apt-get update;
    sudo apt-get upgrade;
 ```
 
-4. Install pip (the Python's package manager):
+6. Install pip (the Python's package manager):
 
 ```bash
    sudo apt-get install python-pip
 ```
 
-5. Install the numpy package:
+7. Install the numpy package:
 
 ```bash
    sudo apt-get install python-numpy
 ```
 
-6. Install the color package:
+8. Install the color package:
 
 ```bash
    sudo pip install colour
 ```
 
-7. Re-update the OS packages to the latest version:
+9. Re-update the OS packages to the latest version:
 
 ```bash
    sudo apt-get update;
 ```
 
-8. Clone the Neopixel drivers (Python wrapper for the robot's LEDs) from git and install them:
+10. Clone the Neopixel drivers (Python wrapper for the robot's LEDs) from git and install them:
 
 ```bash
    sudo apt-get install build-essential python-dev git scons swig;
@@ -52,13 +56,18 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
    sudo python setup.py install;
 ```
 
-9. Clone the YOLO project to the device. The project files are available in [GitHub](https://github.com/patricialvesoliveira/YOLO-Software).
+9. Go back to the home directory. Clone the YOLO project to the device. The project files are available in [GitHub](https://github.com/patricialvesoliveira/YOLO-Software).
 
 ```bash
    git clone https://github.com/patricialvesoliveira/YOLO-Software.git
 ```
 
-10. Congratulations! You are ready to use our API, namely to create your own characters. The next wiki sections (
+10. Enter the `Examples` directory and execute one of the provided API use cases: 
+```bash
+   cd home/YOLO-Software/Examples
+   sudo python exampleBarbie.py
+```
+If no error is detected, Congratulations! **You are ready to use our API, namely to create your own characters**. The next wiki sections (
 [API Documentation](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Documentation) 
 and
 [Examples](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Examples) 

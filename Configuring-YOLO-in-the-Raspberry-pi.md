@@ -10,15 +10,15 @@ Now that the Raspberry Pi is configured, the project code along with some additi
 
 4. Expand your filesystem to include all available space on your Micro-SD card by executing the command 
 ```bash
-   sudo raspi-config;
+   sudo raspi-config
 ``` 
 and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry should be rebooted;
 
 5. Update and upgrade the OS to the latest version:
 
 ```bash
-   sudo apt-get update;
-   sudo apt-get upgrade;
+   sudo apt-get update
+   sudo apt-get upgrade
 ```
 
 6. Install pip (the Python's package manager):
@@ -42,18 +42,18 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
 9. Re-update the OS packages to the latest version:
 
 ```bash
-   sudo apt-get update;
+   sudo apt-get update
 ```
 
 10. Clone the Neopixel drivers (Python wrapper for the robot's LEDs) from git and install them:
 
 ```bash
    sudo apt-get install build-essential python-dev git scons swig;
-   git clone https://github.com/jgarff/rpi_ws281x.git;
-   cd rpi_ws281x;
-   sudo scons;
-   cd python;
-   sudo python setup.py install;
+   git clone https://github.com/jgarff/rpi_ws281x.git
+   cd rpi_ws281x
+   sudo scons
+   cd python
+   sudo python setup.py install
 ```
 
 11. Go back to your `home` sub-directory. Clone the YOLO project to the device. The project files are available in [GitHub](https://github.com/patricialvesoliveira/YOLO-Software).

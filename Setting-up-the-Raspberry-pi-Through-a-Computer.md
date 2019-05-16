@@ -20,7 +20,7 @@ network={
          psk="<your network password>"
 }
 ```
-, where &lt;your country code&gt; should be replaced with the code of the user's country (for example _PT_ for Portuguese users or _USA_ for North American users); &lt;some network name&gt; should be replaced with the WPA-PSK key for the network where the robot is going to be connected and &lt;some network password&gt; should be replaced with the password for the network where the robot is going to be connected; The default key and password of the network can be found in the router.
+, where `<your country code>` should be replaced with the code of the user's country (for example _PT_ for Portuguese users or _USA_ for North American users); `<some network name>` should be replaced with the WPA-PSK key for the network where the robot is going to be connected and `<some network password>` should be replaced with the password for the network where the robot is going to be connected; The default key and password of the network can be found in the router.
 
 3. Depending on the network, it might be necessary to assign a static IP to the Raspberry pi, which requires adding these lines to the OS file _etc/dhcpcd.conf_. **This step is optional**:
 ```bash
@@ -29,6 +29,6 @@ static ip_address= <static ip address>
 static routers= <router address>
 static domain_name_servers= <dns address>
 ```
-, where &lt;static ip address&gt; should be replaced with the ip adress you would like the robot to have; &lt;router address&gt; should be replaced with the address of the router and &lt;dns address&gt; should be replaced with the address of the domain name server you want to use. For example, google's DNS IPs are 8.8.8.8 and 8.8.4.4 according to [this support page](https://developers.google.com/speed/public-dns/docs/using).
+, where `<static ip address>` should be replaced with the ip adress you would like the robot to have; `<router address>` should be replaced with the address of the router and `<dns address>` should be replaced with the address of the domain name server you want to use. For example, google's DNS IPs are 8.8.8.8 and 8.8.4.4 according to [this support page](https://developers.google.com/speed/public-dns/docs/using).
 
 

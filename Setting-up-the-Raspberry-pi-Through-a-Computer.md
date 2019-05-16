@@ -31,4 +31,4 @@ static domain_name_servers= <dns address>
 ```
 , where `<static ip address>` should be replaced with the ip adress you would like the robot to have; `<router address>` should be replaced with the address of the router and `<dns address>` should be replaced with the address of the domain name server you want to use. For example, google's DNS IPs are 8.8.8.8 and 8.8.4.4 according to [this support page](https://developers.google.com/speed/public-dns/docs/using).
 
-
+4. Plug the SD card in the Raspberry Pi and continue to the next setup phase: [Configuring YOLO in the Raspberry pi](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Configuring-YOLO-in-the-Raspberry-pi).

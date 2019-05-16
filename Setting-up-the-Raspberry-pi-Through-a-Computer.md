@@ -1,5 +1,5 @@
 In order to set up the Raspberry Pi, some steps must be followed:
-1. Flash the Raspbian Stretch Lite OS image onto a MicroSD card with a capacity equal or bigger than 16Gb and follow a headless setup. This setup can be easily done as follows:
+1. Flash the Raspbian Stretch Lite OS image onto a MicroSD card with a capacity equal or bigger than 16Gb. This step can be easily done as follows:
 - Download the Raspbian Stretch Lite OS image using this [link](https://downloads.raspberrypi.org/raspbian_lite_latest) 
 - Plug the SD card and format it if not recognized. The formatting of the card can be done using the file explorer in Windows or the disk management utilities present in MAC or linux distributions such as Ubuntu;
 - Install Raspbian into the card using a flashing tool such as [Balena Etcher](https://www.balena.io/etcher/). Follow the in-tool guide in the process.

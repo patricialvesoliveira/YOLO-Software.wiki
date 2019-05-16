@@ -12,6 +12,7 @@ ctrl_interface=DIR=/var/run/wpa_supplicant GROUP
 update_config=1
 country=<your country code>
 
+
 # home network; allow all valid ciphers
 network={
          ssid="<your network name>"
@@ -21,6 +22,7 @@ network={
 }
 ```
 , where `<your country code>` should be replaced with the code of the user's country (for example _PT_ for Portuguese users or _USA_ for North American users); `<some network name>` should be replaced with the WPA-PSK key for the network where the robot is going to be connected and `<some network password>` should be replaced with the password for the network where the robot is going to be connected; The default key and password of the network can be generally found in a label positioned in the back or bottom of the router.
+
 
 3. Depending on the network, it might be necessary to assign a static IP to the Raspberry pi, which requires adding these lines to the OS file _etc/dhcpcd.conf_. **This step is optional**:
 ```bash

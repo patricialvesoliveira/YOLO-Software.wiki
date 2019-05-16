@@ -29,6 +29,6 @@ static ip_address= <static ip address>
 static routers= <router address>
 static domain_name_servers= <dns address>
 ```
-, where &lt;static ip address&gt; should be replaced with the ip adress you would like the robot to have; &lt;router address&gt; should be replaced with the address of the router and &lt;dns address&gt; should be replaced with the address of the domain name server you want to use. For example, google's DNS ips are 8.8.8.8 and 8.8.4.4 according to [this support page](https://developers.google.com/speed/public-dns/docs/using).
+, where &lt;static ip address&gt; should be replaced with the ip adress you would like the robot to have; &lt;router address&gt; should be replaced with the address of the router and &lt;dns address&gt; should be replaced with the address of the domain name server you want to use. For example, google's DNS IPs are 8.8.8.8 and 8.8.4.4 according to [this support page](https://developers.google.com/speed/public-dns/docs/using).
 
 

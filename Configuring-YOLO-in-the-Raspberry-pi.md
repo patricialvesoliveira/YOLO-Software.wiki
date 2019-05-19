@@ -24,15 +24,11 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
    sudo apt-get install python-pip
 ```
 
-7. Install the numpy package:
+7. Install the YOLO required packages:
 
 ```bash
    sudo apt-get install python-numpy
-```
 
-8. Install the YOLO required packages:
-
-```bash
    sudo pip install colour
 
    #scipy cannot be installed via pip install
@@ -47,13 +43,13 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
    sudo pip install evdev
 ```
 
-9. Re-update the OS packages to the latest version:
+8. Re-update the OS packages to the latest version:
 
 ```bash
    sudo apt-get update
 ```
 
-10. Clone the Neopixel drivers (Python wrapper for the robot's LEDs) from git and install them:
+9. Clone the Neopixel drivers (Python wrapper for the robot's LEDs) from git and install them:
 
 ```bash
    sudo apt-get install build-essential python-dev git scons swig;
@@ -64,14 +60,14 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
    sudo python setup.py install
 ```
 
-11. Go back to your `home` sub-directory. Clone the YOLO project to the device. The project files are available in [GitHub](https://github.com/patricialvesoliveira/YOLO-Software).
+10. Go back to your `home` sub-directory. Clone the YOLO project to the device. The project files are available in [GitHub](https://github.com/patricialvesoliveira/YOLO-Software).
 
 ```bash
    cd ../..
    git clone https://github.com/patricialvesoliveira/YOLO-Software.git
 ```
 
-12. Enter the `Examples` directory and execute one of the provided API use cases: 
+11. Enter the `Examples` directory and execute one of the provided API use cases: 
 ```bash
    cd home/YOLO-Software/Examples
    sudo python exampleBarbie.py

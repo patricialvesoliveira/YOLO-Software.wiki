@@ -40,3 +40,4 @@
 - [Barbie](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Barbie)
 - [Mickey](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mickey)
 - [Bugs Bunny](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Bugs-Bunny)
+- [Ginie](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Ginie)

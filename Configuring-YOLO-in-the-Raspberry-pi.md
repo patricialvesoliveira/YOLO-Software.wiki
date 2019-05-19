@@ -30,12 +30,19 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
    sudo apt-get install python-numpy
 ```
 
-8. Install the YOLO required package:
+8. Install the YOLO required packages:
 
 ```bash
    sudo pip install colour
-   sudo apt-get install python-scipy (cannot be installed via pip install scipy due to some package limitations)
-   sudo apt-get install python-opencv (same limitation as the previous command. Installed for package cv2)
+
+   #scipy cannot be installed via pip install
+   #due to some package limitations
+   sudo apt-get install python-scipy 
+
+   #same limitation as for scipy. 
+   #Installed in order to use package cv2 in the machine learning scripts
+   sudo apt-get install python-opencv 
+
    sudo pip install pytweening
    sudo pip install evdev
 ```

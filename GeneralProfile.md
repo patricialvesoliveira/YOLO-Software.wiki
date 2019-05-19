@@ -46,5 +46,5 @@ behaviorList = []
 behaviorList.append(BlinkBehaviorEaseInOut(bodyRef, bodyColor, ColorBrightness.HIGH, 1, 2.0, Color(rgb=(0.0, 0.0, 0.0))))
 idleBehavior = ComposedBehavior(bodyRef, behaviorList)
     
-customGeneralProfile = GeneralProfile("CustomGeneral", helloBehavior, goodbyeBehavior, puppeteerBehavior, idleBehavior)
+customGeneralProfile = GeneralProfile("CustomGeneral", helloBehavior, goodbyeBehavior, puppeteerBehavior, idleBehavior, 3.0)
 ```

@@ -15,7 +15,7 @@ BlinkBehavior(bodyRef, blinkColor, brightness, maxBehaviorRepetitions, duration,
 | bodyRef: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) | A reference to the agent's [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) instance.                                                        |
 | blinkColor: [Color](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Color) | The color of the behavior's blink procedure. |
 | brightness: [ColorBrightness](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body-Enumerations) | The brightness of the behavior's blink procedure. |
-| maxBehaviorRepetitions: int | Indicates the [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) the mind will consider during an interaction. |
+| maxBehaviorRepetitions: int | The total number of times the behavior is executed. |
 | duration: float | The duration of the behavior in seconds. |
 | defaultColor: Color | The color considered when the blink animation ends. |
 

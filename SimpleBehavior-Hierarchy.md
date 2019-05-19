@@ -13,11 +13,11 @@ BlinkBehavior(bodyRef, blinkColor, brightness, maxBehaviorRepetitions, duration,
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | bodyRef: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) | A reference to the agent's [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) instance.                                                        |
-| blinkColor: [Color](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Color) | The color of the behavior's blink procedure. |
-| brightness: [ColorBrightness](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body-Enumerations) | The brightness of the behavior's blink procedure. |
+| blinkColor: [Color](https://pypi.org/project/colour/) | The color of the behavior's blink procedure. |
+| brightness: [ColorBrightness](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Enumerations) | The brightness of the behavior's blink procedure. |
 | maxBehaviorRepetitions: int | The total number of times the behavior is executed. |
 | duration: float | The duration of the behavior in seconds. |
-| defaultColor: Color | The color considered when the blink animation ends. |
+| defaultColor: [Color](https://pypi.org/project/colour/) | The color considered when the blink animation ends. |
 
 
 
@@ -45,7 +45,7 @@ This method checks if the behavior is over.
 
 
 ```python 
-lerpColor(percentage: decimal, currentColor: Color, newColor: Color): Color
+lerpColor(percentage: decimal, currentColor: [Color](https://pypi.org/project/colour/), newColor: [Color](https://pypi.org/project/colour/)): [Color](https://pypi.org/project/colour/)
 ```
 ### Description
 This method applies a smooth transition between colors considering a certain ratio.
@@ -55,8 +55,8 @@ This method applies a smooth transition between colors considering a certain rat
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | percentage: decimal | The ratio to consider. |
-| currentColor: Color | The lerp's starting color. |
-| newColor: Color | The lerp's ending color. |
+| currentColor: [Color](https://pypi.org/project/colour/) | The lerp's starting color. |
+| newColor: [Color](https://pypi.org/project/colour/) | The lerp's ending color. |
 
 ## BlinkBehavior sub-classes:
 - **BlinkBehaviorEaseIn**: The robot's crown lights gradually turn on according to a sin function interpolation;
@@ -83,7 +83,7 @@ MoveBehavior(bodyRef, movementSpeed, movementDirection, maxBehaviorRepetitions, 
 | movementDirection: [MovementDirection](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Behavior-Enumerations) | The brightness of the behavior's blink procedure. |
 | maxBehaviorRepetitions: int | Indicates the [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) the mind will consider during an interaction. |
 | duration: float | The duration of the behavior in seconds. |
-| defaultColor: Color | The color considered when the blink animation ends. |
+| defaultColor: [Color](https://pypi.org/project/colour/) | The color considered when the blink animation ends. |
 
 
 

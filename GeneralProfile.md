@@ -5,7 +5,7 @@ This structure allows the parameterization of some broader behaviors of the robo
 ### Constructor
 
 ```python 
-GeneralProfile(name, helloBehavior, goodbyeBehavior, pupeteerBehavior, idleBehavior)
+GeneralProfile(name, helloBehavior, goodbyeBehavior, pupeteerBehavior, idleBehavior, minimumTouchTimeInSeconds)
 ```
 
 ### Attributes
@@ -17,7 +17,7 @@ GeneralProfile(name, helloBehavior, goodbyeBehavior, pupeteerBehavior, idleBehav
 | goodbyeBehavior: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) | [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) executed when the current interaction ends. |
 | pupeteerBehavior: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) | [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) executed while the robot is held. |
 | idleBehavior: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) | [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) executed while the robot waits for events to be triggered. |
-| minimumTouchTimeInSeconds: float | The time needed to activate a behavior while the robot is being held during an interaction. |
+| minimumTouchTimeInSeconds: float | The time needed to activate a personality or creativity behavior (if any) while the robot is being held during an interaction. |
 
 
 # Default GeneralProfile

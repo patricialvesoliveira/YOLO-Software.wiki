@@ -5,7 +5,7 @@ This structure allows the parameterization of the behaviours used by the robot w
 ### Constructor
 
 ```python 
-PersonalityProfile(name, minimumTouchTimeInSeconds, attentionCallBehavior, attentionCallBehaviorDelayInSeconds, personalityBehaviorList)
+PersonalityProfile(name, attentionCallBehavior, attentionCallBehaviorDelayInSeconds, personalityBehaviorList)
 ```
 
 ### Attributes
@@ -13,7 +13,6 @@ PersonalityProfile(name, minimumTouchTimeInSeconds, attentionCallBehavior, atten
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | name: string                                 | The name given to the profile. |
-| minimumTouchTimeInSeconds: float | The time needed to activate a behavior while the robot is being held during an interaction. |
 | attentionCallBehavior: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) | [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) used when the robot performs an attention call. |
 | attentionCallBehaviorDelayInSeconds: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) | The time needed to activate an attention call. |
 | personalityBehaviorList: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior)[] | An array with all the possible personality behaviors which can be triggered in the course of an interaction. |
@@ -21,11 +20,11 @@ PersonalityProfile(name, minimumTouchTimeInSeconds, attentionCallBehavior, atten
 
 # Default PersonalityProfile
 
-The current default PersonalityProfile corresponds to an empty behavior.
+The current default PersonalityProfile corresponds to an empty behavior. Its `attentionCallBehaviorDelayInSeconds` is set to the value `30`.
 
 # PersonalityProfile Presets
 
-Three presets were developed for the PersonaliyProfile classes: "AFFECTIVE", "PUNK" and "ALOOF".
+Three presets were developed for the PersonaliyProfile classes: "AFFECTIVE", "PUNK" and "ALOOF". Their `attentionCallBehaviorDelayInSeconds` is set to the value `30`.
 
 The "AFFECTIVE" preset includes the following behaviors:
 
@@ -83,5 +82,5 @@ personalityBehavior1 = ComposedBehavior(bodyRef, behaviorList)
 personalityBehaviorList = []
 personalityBehaviorList.append(personalityBehavior1)
     
-customPersonalityProfile = PersonalityProfile("CustomPersonality", 1.0, attentionCallBehavior, 30.0, personalityBehaviorList)
+customPersonalityProfile = PersonalityProfile("CustomPersonality", attentionCallBehavior, 30.0, personalityBehaviorList)
 ```

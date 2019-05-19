@@ -1,4 +1,5 @@
-(TODO description). Its uses the following profiles:
+We remember that in order to fully understand the examples, we recommend the user look through the extent of our API, namely our [Simple Behavior Hierarchy](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior-Hierarchy) and [Composed Behavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) modules.
+This example is based on the [Bugs Bunny](https://pt.wikipedia.org/wiki/Bugs_Bunny) characters. Its uses the following profiles:
 
 ### GeneralProfile:
 

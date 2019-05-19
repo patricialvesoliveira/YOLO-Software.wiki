@@ -23,7 +23,7 @@ GeneralProfile(name, helloBehavior, goodbyeBehavior, pupeteerBehavior, idleBehav
 # Default GeneralProfile
 
 When no general profile is parameterized and passed to the agent, one is generated automatically. 
-This parameterization is also used when one of three presets are used: "AFFECTIVE", "PUNK" and "ALOOF". The `minTouchTimeInSeconds` is set to the value `1.0`. It includes the following behaviors:
+This parameterization is also used when one of three presets are used: "AFFECTIVE", "PUNK" and "ALOOF". Its `minTouchTimeInSeconds` is set to the value `1.0` and it includes the following behaviors:
 
 | Behavior Name                         | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |

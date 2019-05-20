@@ -7,7 +7,7 @@ This example is based on the [Mickey Mouse](https://pt.wikipedia.org/wiki/Mickey
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
 | Hello                | \[1.0,0.0,0.0\] (red)     | High | Ease in | 3.0       | 1    | \-                   | \-         | \-        | \-      | \-   |
 | GoodBye   | \[1.0,0.0,0.0\] (red)      | High | Ease out | 3.0       | 1     | \-                   | \-         | \-        | \-      | \-   |
-| Puppeteer  | \[1.0,0.0,0.0\] (red)      | High | Instant | (performed as long as held) | 1 | \-                   | \-         | \-        | \-      | \-   |
+| Puppeteer  | \[1.0,0.0,0.0\] (red)      | High | Instant | 1 (1 repetition per execution but performed as long as held) | 1 | \-                   | \-         | \-        | \-      | \-   |
 | Idle | \[1.0,0.0,0.0\] (red)      | High | Ease in-out | 2.0       | 1   | \-                   | \-         | \-        | \-      | \-   |
 
 ### PersonalityProfile:

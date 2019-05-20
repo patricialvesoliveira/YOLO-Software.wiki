@@ -53,4 +53,6 @@ This method commands and coordinates the wheel motors so that the robot follows 
 # Example
 
 ```python 
+wheelActuator = WheelActuator()
+wheelActuator.moveTo([1,1], 50)
 ```

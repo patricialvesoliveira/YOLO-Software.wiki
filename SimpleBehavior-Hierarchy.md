@@ -81,7 +81,7 @@ MoveBehavior(bodyRef, movementSpeed, movementDirection, maxBehaviorRepetitions, 
 | bodyRef: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) | A reference to the agent's [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) instance.                                                        |
 | movementSpeed: decimal | The speed to which the robot moves. |
 | movementDirection: [MovementDirection](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Behavior-Enumerations) | The brightness of the behavior's blink procedure. |
-| maxBehaviorRepetitions: int | Indicates the [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) the mind will consider during an interaction. |
+| maxBehaviorRepetitions: int |  The total number of times the behavior is executed. |
 | duration: float | The duration of the behavior in seconds. |
 | defaultColor: [Color](https://pypi.org/project/colour/) | The color considered when the blink animation ends. |
 

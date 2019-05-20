@@ -29,9 +29,9 @@
 - [LED Actuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/LEDActuator)
 - [Wheel Actuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/WheelActuator)
 
-# [**Enumerations**](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind-Enumerations)
+[**Enumerations**](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind-Enumerations)
 
-**Machine Learning (Ankita)**
+# **Machine Learning (Ankita)**
 - [Description of used algorithm?](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Machine-Learning)
 - [Code references?](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Machine-Learning)
 

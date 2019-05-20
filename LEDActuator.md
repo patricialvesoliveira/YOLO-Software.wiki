@@ -41,5 +41,8 @@ This method commands the LEDs to display the last set color with a certain inten
 # 
 
 # Example
-
-**TODO**
+```python
+LEDActuator = LEDActuator()
+LEDActuator.setColor(1.0, 0.0, 0.0)
+LEDActuator.setBrightness(100)
+```

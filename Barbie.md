@@ -7,7 +7,7 @@ This example is based on the [Barbie doll](https://pt.wikipedia.org/wiki/Barbie)
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
 | Hello                | \[1.0,0.4,0.6\] (pink)     | High | Ease in | 3.0  | 1    | \-                   | \-         | \-        | \-      | \-   |
 | GoodBye   | \[1.0,0.4,0.6\] (pink)     | High | Ease out | 3.0  | 1    | \-                   | \-         | \-        | \-      | \-   |
-| Puppeteer  | \[1.0,0.4,0.6\] (pink)     | High | Instant | 1 (1 repetition1 per execution but performed as long as held) | 1  | \-                   | \-         | \-        | \-      | \-   |
+| Puppeteer  | \[1.0,0.4,0.6\] (pink)     | High | Instant | 1 (1 repetition per execution but performed as long as held) | 1  | \-                   | \-         | \-        | \-      | \-   |
 | Idle | \[1.0,0.4,0.6\] (pink)     | High | Ease in-out | 2.0  | 1  | \-                   | \-         | \-        | \-      | \-   |
 
 ### PersonalityProfile:

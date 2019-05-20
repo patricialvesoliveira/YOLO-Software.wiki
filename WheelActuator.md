@@ -45,7 +45,7 @@ This method commands and coordinates the wheel motors so that the robot follows 
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
-| waypoint: Vector2(int,int) | Target movement coordenates. The coordinates correspond to those given in the figure above. |
+| waypoint: Vector2(int,int) | Target movement coordenates. The coordinates correspond to those given in the figure above (or middle points interpolated between such coordinates). |
 | speed: float | Motor speed in meters per second. |
 
 # 

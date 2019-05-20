@@ -13,7 +13,7 @@ SimpleBehavior(bodyRef, maxBehaviorRepetitions, duration)
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | bodyRef: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) | A reference to the Body of the Agent instance being applied. This reference is needed so that the behavior has access to the actuators while it is being executed. |
-| maxBehaviorRepetitions: int | Indicates the [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) the mind will consider during an interaction. |
+| maxBehaviorRepetitions: int |  The total number of times the behavior is executed. |
 | duration: float | The duration of the behavior in seconds. |
 
 

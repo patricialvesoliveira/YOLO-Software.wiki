@@ -6,6 +6,6 @@ YOLO uses Machine Learning to determine the shape of movement of the robot. We g
 5. Perimeter of figure / Perimeter of minimum bounding rectangle
 6. Squared area of figure / (Area of minimum bounding triangle) * (Area of minimum bounding rectangle)
 
-We run these features through KNN algorithm to find the shape from given input.
-![WorkFlow](https://www.dropbox.com/s/t7efszx9kb1ugcc/Screenshot%202019-05-24%2017.21.55.png?dl=0)
+We run these features through KNN algorithm to find the shape from given input. KNN classifier classifies the input into one of the following output: Circle, Rectangles, Loops, Spikes, straight line.
+![](https://www.dropbox.com/s/t7efszx9kb1ugcc/Screenshot%202019-05-24%2017.21.55.png?dl=0)
 The prediction accuracy for this model with n=3 is 94%

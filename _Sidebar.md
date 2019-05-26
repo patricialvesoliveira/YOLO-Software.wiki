@@ -32,7 +32,7 @@
 [**Enumerations**](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Enumerations)
 
 # **Machine Learning**
-- [Description of used algorithm](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Algorithm)
+- [Description of used algorithm](https://github.com/patricialvesoliveira/YOLO-Software/wiki/tmp.html)
 - [Code references](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Code-References)
 
 # [Examples](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Examples)

@@ -28,13 +28,13 @@ network={
 
 Note that the wpa_supplicant.conf file cannot be loaded after open with certain tools like the Apple notepad.
 
-4. Depending on the network, it might be necessary to assign a static IP to the Raspberry pi, which requires adding these lines to the OS file _etc/dhcpcd.conf_. **This step is optional**:
+4. Plug the SD card in the Raspberry Pi and continue to the next setup phase: [Configuring YOLO in the Raspberry Pi](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Configuring-YOLO-in-the-Raspberry-pi).
+
+Note: Depending on the network, it might be necessary to assign a static IP to the Raspberry Pi, which requires adding these lines to the OS file _etc/dhcpcd.conf_. **This step is optional**:
 ```bash
 interface wlan0
 static ip_address= <static ip address>
 static routers= <router address>
 static domain_name_servers= <dns address>
 ```
-, where `<static ip address>` should be replaced with the ip adress you would like the robot to have; `<router address>` should be replaced with the address of the router and `<dns address>` should be replaced with the address of the domain name server you want to use. For example, google's DNS IPs are 8.8.8.8 and 8.8.4.4 according to [this support page](https://developers.google.com/speed/public-dns/docs/using).
-
-5. Plug the SD card in the Raspberry Pi and continue to the next setup phase: [Configuring YOLO in the Raspberry pi](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Configuring-YOLO-in-the-Raspberry-pi).
+, where `<static ip address>` should be replaced with the ip adress you would like the robot to have; `<router address>` should be replaced with the address of the router and `<dns address>` should be replaced with the address of the domain name server you want to use. For example, Google's DNS IPs are 8.8.8.8 and 8.8.4.4 according to [this support page](https://developers.google.com/speed/public-dns/docs/using).

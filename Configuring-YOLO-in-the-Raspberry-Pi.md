@@ -1,6 +1,6 @@
 Now that the Raspberry Pi is configured, the project code along with some additional imported libraries must be installed. As our software was developed in Python (v 2.7), the code and packages can be easily installed the following way:
 
-1. Connect the power USB cable of the robot to either a computer or a power bank. Let it automatically boot and connect to the Wi-Fi network . A good indicator that the robot is on is that the raspberry green light stops rapidly blinking;
+1. Connect the power USB cable of the robot to either a computer or a power bank. Let it automatically boot and connect to the Wi-Fi network. The Raspberry Pi is connected when the green light in the board is stable.
 
 2. If part 3. of the previous step was not done, the user needs to get the IP address of the robot. This can be done through the router's administration console, more specifically checking its ARP list.
 

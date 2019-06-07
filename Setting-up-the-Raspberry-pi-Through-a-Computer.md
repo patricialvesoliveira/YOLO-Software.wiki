@@ -3,6 +3,7 @@ In order to set up the Raspberry Pi, some steps must be followed:
    - Download the Raspbian Stretch Lite OS image into a computer using this [link](https://downloads.raspberrypi.org/raspbian_lite_latest) 
    - Plug the SD card into the computer and format it if not recognized. The formatting of the card can be done using the file explorer in [Windows](https://www.lifewire.com/format-sd-card-using-windows-4128719) or the disk management utilities present in [MAC](https://support.apple.com/en-us/HT208496) or Linux distributions such as Ubuntu;
    - Install Raspbian into the card using a flashing tool such as [Balena Etcher](https://www.balena.io/etcher/). Follow the in-tool guide in the process.
+   - Take the SD card off the computer and then plug it again.
 
 2. Now, you are going to need to manipulate some files. Programs such as [Sublime Text](https://www.sublimetext.com/) can be used for the process. Create a blank file called ssh (no extension) and save it to the root of the MicroSD card with the flashed image. Then, create a _wpa_supplicant.conf_ file which allows the raspberry to connect to a wifi network when it turns on (The user MUST PAY CLOSE ATTENTION for different encodings in this file as it cannot be loaded after been open with certain tools like the Apple notepad. Sublime Text is a valid option to consider for editing text while executing the current and following steps). The _wpa_supplicant.conf_ file can be set as:
 

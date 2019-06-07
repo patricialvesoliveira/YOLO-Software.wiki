@@ -2,7 +2,7 @@ Now that the Raspberry Pi is configured, the project code along with some additi
 
 1. Connect the power USB cable of the robot to either a computer or a power bank. Let it automatically boot and connect to the Wi-Fi network. The Raspberry Pi is connected when the green light in the board is stable.
 
-2. If part 3. of the previous step was not done, the user needs to get the IP address of the robot. This can be done through the router's administration console, more specifically checking its ARP list.
+2. Now, we need to acquire the IP address of the robot. The IP can be acquired through the router's administration console, more specifically checking its ARP list. The specifics for this step will vary according to the router.
 
 3. Connect to the Raspberry Pi through SSH (using its IP address). This can be done in the terminal, if using either Macintosh or a Linux distribution. To directly connect to the Pi through SSH in Windows, programs such as [PUTTY](https://www.putty.org/) can be used. In addition, the [Sublime Text](https://www.sublimetext.com/) plug-in [Sublime SFTP](https://wbond.net/sublime_packages/sftp) can be used to easily transfer and edit the files through SSH.
 If a conexion cannot be established, please verify if the IP is not already saved as a known connection. To remove the IP from the known connections just either remove the using the Linux/MAC terminal command `ssh-keygen -R <IP address>` (where <IP address> is the robot IP address). If using Windows, delete the entries related to the IP address in the PuTTY registers under the register directory `HKEY_CURRENT_USER\SoftWare\SimonTatham\PuTTY\SshHostKeys`.

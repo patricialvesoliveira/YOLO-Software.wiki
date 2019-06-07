@@ -10,8 +10,7 @@ In order to set up the Raspberry Pi, some steps must be followed:
 3. Create a _wpa_supplicant.conf_ file which allows the raspberry-pi to connect to a wifi network when it turns on. To create this file, use programs such as [Sublime Text](https://www.sublimetext.com/). The _wpa_supplicant.conf_ file should contain the following code:
 
 ```bash
-ctrl_interface=DIR=/var/run/wpa_supplicant GROUP
-    =netdev
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP =netdev
 update_config=1
 country=<your country code>
 

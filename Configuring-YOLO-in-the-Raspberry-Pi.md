@@ -9,9 +9,9 @@ If a connection cannot be established, verify if the IP is not already saved as 
 
 4. Expand your filesystem to include all available space on your Micro-SD card by executing the command 
 `sudo raspi-config` 
-and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry should be rebooted;
+and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry should be rebooted.
 
-5. Update and upgrade the OS to the latest version:
+5. Re-connect to the Raspberry-Pi. Update and upgrade the OS to the latest version:
 
 ```bash
    sudo apt-get update

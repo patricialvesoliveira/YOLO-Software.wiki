@@ -76,9 +76,11 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
 12. Enter the `Examples` directory and execute one of the provided API use cases: 
 ```bash
    cd YOLO-Software/Examples
-   sudo python exampleBarbie.py
+   sudo python examplehelloWorld.py
 ```
-**If no error is detected, Congratulations! You are ready to use our API, namely to create your own characters**. The next wiki sections (
+To start the example, click on the touch sensor of YOLO. If no error is detected, congratulations! You are ready to use our API, namely to create your own characters.
+
+The next wiki sections (
 [API Documentation](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Documentation) 
 and
 [Examples](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Examples) 

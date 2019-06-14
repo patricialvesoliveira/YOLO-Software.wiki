@@ -45,7 +45,7 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
 ```
 
 
-8. Clone the Neopixel drivers (Python wrapper for the robot's LEDs) from git and install them:
+8. Clone the Neopixel drivers from git and install them:
 
 ```bash
    sudo apt-get install build-essential python-dev git scons swig;

@@ -15,7 +15,7 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
 
 ```bash
    sudo apt-get update;
-   sudo apt-get upgrade;
+   sudo apt-get upgrade
 ```
 
 6. Install pip (the Python's package manager):
@@ -54,7 +54,7 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
    cd rpi_ws281x;
    sudo scons;
    cd python;
-   sudo python setup.py install;
+   sudo python setup.py install
 ```
 
 

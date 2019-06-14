@@ -21,34 +21,35 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
 6. Install pip (the Python's package manager):
 
 ```bash
-   sudo apt-get install python-pip;
+   sudo apt-get install python-pip
 ```
 
 7. Install the YOLO required packages:
 
 ```bash
-   sudo apt-get install python-numpy;
+   sudo apt-get install python-numpy
 
-   sudo pip install colour;
+   sudo pip install colour
 
    #scipy cannot be installed via pip install
    #due to some package limitations
-   sudo apt-get install python-scipy;
+   sudo apt-get install python-scipy
 
    #same limitation as for scipy
    #installed in order to use package cv2
    #in the machine learning scripts
-   sudo apt-get install python-opencv; 
+   sudo apt-get install python-opencv
 
-   sudo pip install pytweening;
-   sudo pip install evdev;
+   sudo pip install pytweening
+   sudo pip install evdev
 ```
 
 
 8. Clone the Neopixel drivers from git and install them:
 
 ```bash
-   sudo apt-get install build-essential python-dev git scons swig;
+   sudo apt-get install build-essential python-dev git scons swig
+
    git clone https://github.com/jgarff/rpi_ws281x.git;
    cd rpi_ws281x;
    sudo scons;

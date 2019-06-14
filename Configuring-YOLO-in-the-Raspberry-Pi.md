@@ -36,7 +36,8 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
    sudo apt-get install python-scipy 
 
    #same limitation as for scipy
-   #installed in order to use package cv2 in the machine learning scripts
+   #installed in order to use package cv2
+   #in the machine learning scripts
    sudo apt-get install python-opencv 
 
    sudo pip install pytweening

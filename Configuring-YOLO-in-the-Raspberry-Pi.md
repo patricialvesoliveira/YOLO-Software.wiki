@@ -75,7 +75,7 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
 
 12. Enter the `Examples` directory and execute one of the provided API use cases: 
 ```bash
-   cd home/YOLO-Software/Examples
+   cd YOLO-Software/Examples
    sudo python exampleBarbie.py
 ```
 **If no error is detected, Congratulations! You are ready to use our API, namely to create your own characters**. The next wiki sections (

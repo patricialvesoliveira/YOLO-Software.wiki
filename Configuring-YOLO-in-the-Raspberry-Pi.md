@@ -78,10 +78,6 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
    cd YOLO-Software/Examples
    sudo python examplehelloWorld.py
 ```
-To start the example, click on the touch sensor of YOLO. If no error is detected, congratulations! You are ready to use our API, namely to create your own characters.
+To start the example, click on the touch sensor of YOLO. If no error is detected, **congratulations, you made it!**
 
-The next wiki sections (
-[API Documentation](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Documentation) 
-and
-[Examples](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Examples) 
-) detail our API's modules and present some example characters.
+In the next wiki sections, you can explore more [examples](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Examples) of characters that were created by us. You can also use the [API Documentation](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Documentation) to create your own characters. If you want to have a creativity-stimulating robot, you can choose between one of the [personalities](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile) (Punk, Aloof, or Affective) that already have creativity techniques implemented.

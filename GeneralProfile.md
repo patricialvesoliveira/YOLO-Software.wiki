@@ -1,4 +1,4 @@
-This structure allows the parameterization of some broader behaviors of the robot like how the robot starts and ends an interaction, how it behaves while waiting for user input and how it reacts when being held.
+This structure allows the parameterization of some broader behaviors of the robot, such as how the robot starts and ends an interaction, how it behaves while waiting for the user's input, and how it reacts when being held.
 
 # Constructor and Attributes
 

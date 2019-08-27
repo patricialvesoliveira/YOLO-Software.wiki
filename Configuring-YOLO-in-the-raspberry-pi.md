@@ -1,11 +1,11 @@
-Now that the Raspberry Pi is configured, the project code along with some additional imported libraries must be installed. As our software was developed in Python (v 2.7), the code and packages can be easily installed the following way:
+Now that the raspberry pi is configured, the project code along with some additional imported libraries must be installed. As our software was developed in Python (v 2.7), the code and packages can be easily installed the following way:
 
-1. Connect the power USB cable of the robot to either a computer or a power bank. Let it automatically boot and connect to the Wi-Fi network. The Raspberry Pi is connected when the green light in the board is stable.
+1. Connect the power USB cable of the robot to either a computer or a power bank. Let it automatically boot and connect to the Wi-Fi network. The Raspberry Pi is connected when the green light on the board is stable.
 
 2. Now, we need to acquire the IP address of the robot. The IP can be acquired through the router's administration console, more specifically checking its ARP list. The link for the router's administrators console along with the credentials is usually located in one of the stickers present in the router. However, the specifics for this step will vary according to the router.
 
 3. Connect to the Raspberry Pi through SSH using its IP address. If using a Macintosh or a Linux distribution open the terminal and enter the following command: `ssh <robot_ip> -l pi`. If using Windows, connect to the Pi through SSH using programs such as [PUTTY](https://www.putty.org/). In addition, the [Sublime Text](https://www.sublimetext.com/) plug-in [Sublime SFTP](https://wbond.net/sublime_packages/sftp/installation) can be used to easily transfer and edit the files through SSH.
-If a connection cannot be established, verify if the IP is not already saved as a known connection. To remove the IP from the known connections, write this terminal command: `ssh-keygen -R <IP address>` (where <IP address> is the robot IP address). If using Windows, delete the entries related to the IP address in the PuTTY registers under the register directory `HKEY_CURRENT_USER\SoftWare\SimonTatham\PuTTY\SshHostKeys`.
+If a connection cannot be established, verify if the IP is not already saved as a known connection. To remove the IP from the known connections, write this terminal command: `ssh-keygen -R <IP address>` (where <IP address> is the robot IP address). If using Windows, delete the entries related to the IP address in the PuTTY registers under the registered directory `HKEY_CURRENT_USER\SoftWare\SimonTatham\PuTTY\SshHostKeys`.
 
 4. Expand your filesystem to include all available space on your Micro-SD card by executing the command 
 `sudo raspi-config` 
@@ -64,7 +64,7 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
    sudo apt-get update
 ```
 
-10. _Take a deep breath, your almost done ;)_ 
+10. _Take a deep breath, you are almost done ;)_ 
 
 11. Go back to your `home` sub-directory. Clone the YOLO project to the device. The project files are available in [GitHub](https://github.com/patricialvesoliveira/YOLO-Software).
 
@@ -80,4 +80,5 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
 ```
 To start the example, click on the touch sensor of YOLO. If no error is detected, **congratulations, you made it!**
 
-In the next wiki sections, you can explore more [examples](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Examples) of characters that were created by us. You can also use the [API Documentation](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Documentation) to create your own characters. If you want to have a creativity-stimulating robot, you can choose between one of the [personalities](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile) (Punk, Aloof, or Affective) that already have creativity techniques implemented. Enjoy!
+In the next wiki sections, you can explore more [examples](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Examples) of characters that were created by us. You can also use the [API documentation](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Documentation) to create your own characters. If you want to have a creativity-stimulating robot, you can choose between one of the [personalities](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile) (Chatty, Aloof, or Harmonious) that already have creativity techniques implemented.
+Enjoy!

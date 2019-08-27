@@ -8,7 +8,7 @@ This wiki will help the user install, execute, and improve the software which co
 
 The Wiki page is a supplementary material of the following submission:
 
-_Alves-Oliveira, P., Gomes, S., Chankad, A., Pires, A., Arriaga, P., Hoffman, G., & Paiva, A. (2019) Guide to program YOLO, a creativity-stimulating robot for children. SoftwareX (under review)_
+_Alves-Oliveira, P., Gomes, S., Chandak, A., Pires, A., Arriaga, P., Hoffman, G., & Paiva, A. (2019) Guide to program YOLO, a creativity-stimulating robot for children. SoftwareX (under review)_
 
 The guide should be used together with the hardware of YOLO, described in the following publication:
 

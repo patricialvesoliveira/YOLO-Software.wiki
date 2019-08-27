@@ -5,7 +5,7 @@
 ### Constructor
 
 ```python 
-Mind(body, generalProfile, personalityProfile, creativityProfile)
+Mind(body, generalProfile, socialProfile, creativityProfile)
 ```
 
 ### Attributes

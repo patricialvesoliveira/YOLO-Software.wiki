@@ -1,10 +1,10 @@
 Now that the raspberry pi is configured, the project code along with some additional imported libraries must be installed. As our software was developed in Python (v 2.7), the code and packages can be easily installed the following way:
 
-1. Connect the power USB cable of the robot to either a computer or a power bank. Let it automatically boot and connect to the Wi-Fi network. The Raspberry Pi is connected when the green light on the board is stable.
+1. Connect the power USB cable of the robot to either a computer or a power bank. Let it automatically boot and connect to the Wi-Fi network. The raspberry pi is connected when the green light on the board is stable.
 
 2. Now, we need to acquire the IP address of the robot. The IP can be acquired through the router's administration console, more specifically checking its ARP list. The link for the router's administrators console along with the credentials is usually located in one of the stickers present in the router. However, the specifics for this step will vary according to the router.
 
-3. Connect to the Raspberry Pi through SSH using its IP address. If using a Macintosh or a Linux distribution open the terminal and enter the following command: `ssh <robot_ip> -l pi`. If using Windows, connect to the Pi through SSH using programs such as [PUTTY](https://www.putty.org/). In addition, the [Sublime Text](https://www.sublimetext.com/) plug-in [Sublime SFTP](https://wbond.net/sublime_packages/sftp/installation) can be used to easily transfer and edit the files through SSH.
+3. Connect to the raspberry pi through SSH using its IP address. If using a Macintosh or a Linux distribution open the terminal and enter the following command: `ssh <robot_ip> -l pi`. If using Windows, connect to the Pi through SSH using programs such as [PUTTY](https://www.putty.org/). In addition, the [Sublime Text](https://www.sublimetext.com/) plug-in [Sublime SFTP](https://wbond.net/sublime_packages/sftp/installation) can be used to easily transfer and edit the files through SSH.
 If a connection cannot be established, verify if the IP is not already saved as a known connection. To remove the IP from the known connections, write this terminal command: `ssh-keygen -R <IP address>` (where <IP address> is the robot IP address). If using Windows, delete the entries related to the IP address in the PuTTY registers under the registered directory `HKEY_CURRENT_USER\SoftWare\SimonTatham\PuTTY\SshHostKeys`.
 
 4. Expand your filesystem to include all available space on your Micro-SD card by executing the command 

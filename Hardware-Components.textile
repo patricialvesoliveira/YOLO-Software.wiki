@@ -1,5 +1,5 @@
 The hardware components needed to execute the system are listed below.
-Linked are examples of the components.
+Linked are examples of the components for easy purchase. 
 
 * "Raspberry-Pi Zero W":https://www.adafruit.com/product/3400
 

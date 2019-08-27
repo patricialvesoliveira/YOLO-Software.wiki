@@ -27,7 +27,7 @@ network={
 
 Note that the wpa_supplicant.conf file cannot be loaded after open with certain tools like the Apple notepad.
 
-4. Plug the SD card in the Raspberry Pi and continue to the next setup phase: [Configuring YOLO in the Raspberry Pi](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Configuring-YOLO-in-the-Raspberry-pi).
+4. Plug the SD card in the Raspberry Pi and continue to the next setup phase: [Configuring YOLO in the raspberry pi](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Configuring-YOLO-in-the-Raspberry-pi).
 
 Note: Depending on the network, it might be necessary to assign a static IP to the Raspberry Pi, which requires adding these lines to the OS file _etc/dhcpcd.conf_. This step is optional:
 ```bash

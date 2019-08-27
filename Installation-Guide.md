@@ -2,6 +2,6 @@ This guide aims to support the setting up of YOLO software and the integration w
 
 This guide is divided into the following sections: 
 
-- [Hardware Ccomponents](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Hardware-Components)
+- [Hardware components](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Hardware-Components)
 - [Setting up the raspberry-pi](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Setting-up-the-RaspBerry-pi)
 - [Configuring and executing YOLO in the raspberry-pi](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Configuring-YOLO-in-the-Raspberry-pi)

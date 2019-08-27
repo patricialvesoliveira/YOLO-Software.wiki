@@ -1,6 +1,6 @@
 # Welcome to the YOLO Software wiki page
 
-This wiki will help the user install, execute, and improve the software which controls the YOLO robot. This wiki is organized in two main sections:
+This wiki will help the user install, execute, and improve the software which controls the YOLO robot. The organization of this wiki is divided into two main sections:
 
 - [Installation Guide](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Installation-Guide) which directs what the user needs and how he/she can install the current software version;
 
@@ -8,7 +8,7 @@ This wiki will help the user install, execute, and improve the software which co
 
 The Wiki page is a supplementary material of the following submission:
 
-_Alves-Oliveira, P., Gomes, S., Chankad, A., Pires, A., Arriaga, P., Hoffman, G., & Paiva, A. (2019) Guide to program YOLO, a creativity–stimulating robot for children. SoftwareX (under review)_
+_Alves-Oliveira, P., Gomes, S., Chankad, A., Pires, A., Arriaga, P., Hoffman, G., & Paiva, A. (2019) Guide to program YOLO, a creativity-stimulating robot for children. SoftwareX (under review)_
 
 The guide should be used with the hardware of YOLO, described in the following publication:
 

@@ -1,0 +1,3 @@
+In this page, we provide a detailed description of YOLO Software modules. A UML scheme of the current system architecture is included below. Note that the UML indicates some attributes as private despite the fact that they are fully accessible. This only represents their *intended* use. However, the developer may want to use them otherwise.
+
+![UMLOverview](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/UMLOverview.png)

@@ -2,9 +2,10 @@
 
 This wiki will help the user install, execute, and improve the software which controls the YOLO robot. The organization of this wiki is divided into two main sections:
 
-- [Installation Guide](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Installation-Guide) which directs what the user on how to install the current software version of YOLO;
+- [Installation guide](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Installation-Guide) which directs what the user on how to install the current software version of YOLO;
 
-- [API Documentation](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Documentation) which guides the user to both produce meaningful programs using YOLO and to improve the functioning of the current version of the software.
+- [API documentation](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Documentation) which guides the user to both produce meaningful programs using YOLO and to improve the functioning of the current version of the software.
+
 
 The Wiki page is a supplementary material of the following submission:
 

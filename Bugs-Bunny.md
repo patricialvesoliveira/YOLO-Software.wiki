@@ -1,5 +1,4 @@
-We remember that in order to fully understand the examples, we recommend the user look through the extent of our API, namely our [Simple Behavior Hierarchy](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior-Hierarchy) and [Composed Behavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) modules.
-This example is based on the [Bugs Bunny](https://pt.wikipedia.org/wiki/Bugs_Bunny) characters. Its uses the following profiles:
+This example is based on the [Bugs Bunny](https://pt.wikipedia.org/wiki/Bugs_Bunny) characters. It uses the following profiles:
 
 ### GeneralProfile:
 
@@ -10,12 +9,12 @@ This example is based on the [Bugs Bunny](https://pt.wikipedia.org/wiki/Bugs_Bun
 | Puppeteer  | \[0.05,0.05,0.05\](grey)    | Low | Ease in-out | 1.0      | 1 (1 repetition per execution but performed as long as held)  | \-                   | \-         | \-        | \-      | \-   |
 | Idle | \[0.05,0.05,0.05\](grey)  (finishing color: \[0.0,1.0,0.4\](orange) )   | High | Ease in-out | 2.0   | 4  | \-                   | \-         | \-        | \-      | \-   |
 
-### PersonalityProfile:
+### SocialProfile:
 
 | Behavior | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
 | Attention Call | \[0.05,0.05,0.05\](grey)     | Low | Ease out | 4.0      | 1    | \-                   | \-         | \-        | \-      | \-   |
-| Personality 1   | \[0.05,0.05,0.05\](grey) | Low | Ease in-out    | 4.0       | 1 | Circle | 90      | Forward     | 3       | 1.5   |
+| Social 1   | \[0.05,0.05,0.05\](grey) | Low | Ease in-out    | 4.0       | 1 | Circle | 90      | Forward     | 3       | 1.5   |
 
 
 
@@ -57,19 +56,19 @@ attentionCallBehavior = ComposedBehavior(bodyRef, [BlinkBehaviorInstant(bodyRef,
 behaviorList = []
 behaviorList.append(BlinkBehaviorEaseInOut(bodyRef, Color(rgb=(0.05,0.05,0.05)), ColorBrightness.LOW, 1, 4.0, Color(rgb=(0.0, 0.0, 0.0))))
 behaviorList.append(MoveBehaviorStraight(bodyRef, 30, MovementDirection.FORWARD, 2, 1.5))
-personalityBehavior1 = ComposedBehavior(bodyRef, behaviorList)
+socialBehavior1 = ComposedBehavior(bodyRef, behaviorList)
 
 behaviorList = []
 behaviorList.append(BlinkBehaviorEaseInOut(bodyRef, Color(rgb=(0.05,0.05,0.05)), ColorBrightness.LOW, 1, 4.0, Color(rgb=(0.0, 0.0, 0.0))))
 behaviorList.append(MoveBehaviorStraight(bodyRef, 50, MovementDirection.FORWARD, 2, 1.5))
-personalityBehavior2 = ComposedBehavior(bodyRef, behaviorList)
+socialBehavior2 = ComposedBehavior(bodyRef, behaviorList)
 
 
-personalityBehaviorList = []
-personalityBehaviorList.append(personalityBehavior1)
-personalityBehaviorList.append(personalityBehavior2)
+socialBehaviorList = []
+socialBehaviorList.append(socialBehavior1)
+socialBehaviorList.append(socialBehavior2)
 
-bugsBunnyPersonalityProfile = PersonalityProfile("BugsBunnyPersonality", attentionCallBehavior, 10.0, personalityBehaviorList)
+bugsBunnySocialProfile = SocialProfile("BugsBunnySocial", attentionCallBehavior, 10.0, socialBehaviorList)
 
 behaviorList = []
 behaviorList.append(BlinkBehaviorInstant(bodyRef, Color(rgb=(1.0,0.4,0.0)), ColorBrightness.HIGH, 2, 2.0, Color(rgb=(0.0, 0.0, 0.0))))
@@ -98,5 +97,5 @@ bugsBunnyCreativityProfile = CreativityProfile("BugsBunnyCreative",
 	3.1, creativityFallingDict, StoryArcBehaviorType.MIRROR)
 
 
-agent.interact(generalProfile = bugsBunnyGeneralProfile, personalityProfile=bugsBunnyPersonalityProfile, creativityProfile = bugsBunnyCreativityProfile)
+agent.interact(generalProfile = bugsBunnyGeneralProfile, socialProfile=bugsBunnySocialProfile, creativityProfile = bugsBunnyCreativityProfile)
 ```

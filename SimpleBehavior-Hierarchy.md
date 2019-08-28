@@ -1,4 +1,4 @@
-Two child classes [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior) were implemented so that behavior connected to either the [LEDActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/LEDActuator) or [MoveActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/MoveActuator) could be be executed (**BlinkBehavior** and **MoveBehavior**). Moreover, several children of each of those classes were built to reproduce specific behaviors. These classes have a similar signature to [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior), but integrate a small arity of specific attributes and produce a specific output. Below is included only their names, signature and description.
+Two child classes [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior) were implemented so that behavior connected to either the [LEDActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/LEDActuator) or [MoveActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/MoveActuator) could be be executed (**BlinkBehavior** and **MoveBehavior**). Moreover, several children of each of those classes were built to reproduce specific behaviors. These classes have a similar signature to [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior), but integrate a small arity of specific attributes and produce a specific output. Below are included their names, signature, and description.
 
 # BlinkBehavior
 
@@ -59,11 +59,11 @@ This method applies a smooth transition between colors considering a certain rat
 | newColor: [Color](https://pypi.org/project/colour/) | The lerp's ending color. |
 
 ## BlinkBehavior sub-classes:
-- **BlinkBehaviorEaseIn**: The robot's crown lights gradually turn on according to a sin function interpolation;
-- **BlinkBehaviorEaseOut**: The robot's crown lights gradually turn off according to a sin function interpolation;
-- **BlinkBehaviorEaseInOut**: The robot's crown lights gradually turn on and then off according to a sin function interpolation;
-- **BlinkBehaviorInstant**: The robot's crown lights instantly turn on;
-- **BlinkBehaviorLinear**: The robot's crown lights gradually turn on according to a linear interpolation.
+- **BlinkBehaviorEaseIn**: The robot's LED lights gradually turn on according to a sin function interpolation;
+- **BlinkBehaviorEaseOut**: The robot's LED lights gradually turn off according to a sin function interpolation;
+- **BlinkBehaviorEaseInOut**: The robot's LED lights gradually turn on and then off according to a sin function interpolation;
+- **BlinkBehaviorInstant**: The robot's LED lights instantly turn on;
+- **BlinkBehaviorLinear**: The robot's LED lights gradually turn on according to linear interpolation.
 
 
 # MoveBehavior
@@ -93,14 +93,14 @@ MoveBehavior(bodyRef, movementSpeed, movementDirection, maxBehaviorRepetitions, 
 initBehavior(): void
 ```
 ### Description
-This method initializes the actions associated to the behavior.
+This method initializes the actions associated with the behavior.
 
 
 ```python 
 behaviorActions(): void
 ```
 ### Description
-This method executes the actions associated to the behavior.
+This method executes the actions associated with the behavior.
 
 
 ```python 

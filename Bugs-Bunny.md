@@ -1,4 +1,4 @@
-This example is based on the [Bugs Bunny](https://pt.wikipedia.org/wiki/Bugs_Bunny) characters. It uses the following profiles:
+This example is based on the [Bugs Bunny](https://pt.wikipedia.org/wiki/Bugs_Bunny) cartoon character. It uses the following profiles:
 
 ### GeneralProfile:
 

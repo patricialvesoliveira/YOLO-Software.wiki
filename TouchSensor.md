@@ -14,8 +14,8 @@ TouchSensor()
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
-| sensorType: [SensorType](https://github.com/patricialvesoliveira/YOLO-Software/wiki/EnumerationsAndConstants) | The type of the sensor. The value to be always set here is [SensorType.TOUCH](https://github.com/patricialvesoliveira/YOLO-Software/wiki/EnumerationsAndConstants). |
-| state: [TouchState](https://github.com/patricialvesoliveira/YOLO-Software/wiki/EnumerationsAndConstants) | The current state of the sensor. Either [TouchState.NOT_TOUCHING](https://github.com/patricialvesoliveira/YOLO-Software/wiki/EnumerationsAndConstants) when the sensor is not being touched or [TouchState.TOUCHING](https://github.com/patricialvesoliveira/YOLO-Software/wiki/EnumerationsAndConstants) otherwise. |
+| sensorType: [SensorType](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Enumerations) | The type of the sensor. The value to be always set here is [SensorType.TOUCH](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Enumerations). |
+| state: [TouchState](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Enumerations) | The current state of the sensor. Either [TouchState.NOT_TOUCHING](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Enumerations) when the sensor is not being touched or [TouchState.TOUCHING](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Enumerations) otherwise. |
 
 
 # Methods

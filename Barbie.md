@@ -9,12 +9,12 @@ This example is based on the [Barbie doll](https://pt.wikipedia.org/wiki/Barbie)
 | Puppeteer  | \[1.0,0.4,0.6\] (pink)     | High | Instant | 1 (1 repetition per execution but performed as long as held) | 1  | \-                   | \-         | \-        | \-      | \-   |
 | Idle | \[1.0,0.4,0.6\] (pink)     | High | Ease in-out | 2.0  | 1  | \-                   | \-         | \-        | \-      | \-   |
 
-### PersonalityProfile:
+### SocialProfile:
 
 | Behavior | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
 | Attention Call | \[1.0,0.4,0.6\] (pink)     | High | Ease out | 3.0  | 1    | \-                   | \-         | \-        | \-      | \-   |
-| Personality 1   | \[1.0,0.4,0.6\] (pink) | High | Ease in-out    | 4.5  | 1    | Circle | 90      | Forward     | 3       | 1.5   |
+| Social 1   | \[1.0,0.4,0.6\] (pink) | High | Ease in-out    | 4.5  | 1    | Circle | 90      | Forward     | 3       | 1.5   |
 
 
 
@@ -57,12 +57,12 @@ attentionCallBehavior = ComposedBehavior(bodyRef, behaviorList)
 behaviorList = []
 behaviorList.append(BlinkBehaviorEaseInOut(bodyRef, bodyColor, ColorBrightness.HIGH, 1, 4.5, Color(rgb=(0.0, 0.0, 0.0))))
 behaviorList.append(MoveBehaviorCircle(bodyRef, 90, MovementDirection.FORWARD, 3, 1.5))
-personalityBehavior1 = ComposedBehavior(bodyRef, behaviorList)
+socialBehavior1 = ComposedBehavior(bodyRef, behaviorList)
 
-personalityBehaviorList = []
-personalityBehaviorList.append(personalityBehavior1)
+socialBehaviorList = []
+socialBehaviorList.append(socialBehavior1)
 
-barbiePersonalityProfile = PersonalityProfile("BarbiePersonality", attentionCallBehavior, 30.0, personalityBehaviorList)
+barbieSocialProfile = SocialProfile("BarbieSocial", attentionCallBehavior, 30.0, personalityBehaviorList)
 
 behaviorList = []
 behaviorList.append(MoveBehaviorLoops(bodyRef, 30, MovementDirection.FORWARD, 2, 1.5))
@@ -79,5 +79,5 @@ barbieCreativityProfile = CreativityProfile("BarbieCreative",
 	3.1, creativityRABDict, StoryArcBehaviorType.MIRROR)
 
 
-agent.interact(personalityProfile = barbiePersonalityProfile, generalProfile=barbieGeneralProfile, creativityProfile = barbieCreativityProfile)
+agent.interact(socialProfile = barbieSocialProfile, generalProfile=barbieGeneralProfile, creativityProfile = barbieCreativityProfile)
 ```

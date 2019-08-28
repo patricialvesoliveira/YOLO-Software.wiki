@@ -1,5 +1,4 @@
-We remember that in order to fully understand the examples, we recommend the user look through the extent of our API, namely our [Simple Behavior Hierarchy](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior-Hierarchy) and [Composed Behavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) modules.
-This example is based on the [Mickey Mouse](https://pt.wikipedia.org/wiki/Mickey_Mouse) cartoon character. Its uses the following profiles:
+This example is based on the [Mickey Mouse](https://pt.wikipedia.org/wiki/Mickey_Mouse) cartoon character. It uses the following profiles:
 
 ### GeneralProfile:
 
@@ -10,14 +9,14 @@ This example is based on the [Mickey Mouse](https://pt.wikipedia.org/wiki/Mickey
 | Puppeteer  | \[1.0,0.0,0.0\] (red)      | High | Instant | 1 (1 repetition per execution but performed as long as held) | 1 | \-                   | \-         | \-        | \-      | \-   |
 | Idle | \[1.0,0.0,0.0\] (red)      | High | Ease in-out | 2.0       | 1   | \-                   | \-         | \-        | \-      | \-   |
 
-### PersonalityProfile:
+### SocialProfile:
 
 | Behavior | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
 | Attention Call | \[1.0,0.0,0.0\] (red) | High | Ease out | 3.0       | 3    | \-                   | \-         | \-        | \-      | \-   |
-| Personality 1   | \[1.0,0.0,0.0\] (red)  | High | Ease in-out    | 4.5  | 1  | Circle | 90      | Forward     | 3       | 1.5   |
-| Personality 2   | \[1.0,0.0,0.0\] (red)  | High | Ease in-out    | 4.5  | 1    | Circle | 90      | Forward     | 3       | 1.5   |
-| Personality 3   | \[1.0,0.0,0.0\] (red)  | High | Ease in-out    | 3.0       | 1    | - | - | - | - | - |
+| Social 1   | \[1.0,0.0,0.0\] (red)  | High | Ease in-out    | 4.5  | 1  | Circle | 90      | Forward     | 3       | 1.5   |
+| Social 2   | \[1.0,0.0,0.0\] (red)  | High | Ease in-out    | 4.5  | 1    | Circle | 90      | Forward     | 3       | 1.5   |
+| Social 3   | \[1.0,0.0,0.0\] (red)  | High | Ease in-out    | 3.0       | 1    | - | - | - | - | - |
 
 
 ### CreativityProfile:
@@ -58,17 +57,17 @@ attentionCallBehavior = ComposedBehavior(bodyRef, behaviorList)
 behaviorList = []
 behaviorList.append(BlinkBehaviorEaseInOut(bodyRef, bodyColor, ColorBrightness.HIGH, 1, 4.5, Color(rgb=(0.0, 0.0, 0.0))))
 behaviorList.append(MoveBehaviorCircle(bodyRef, 90, MovementDirection.FORWARD, 3, 1.5))
-personalityBehavior1 = ComposedBehavior(bodyRef, behaviorList)
+socialBehavior1 = ComposedBehavior(bodyRef, behaviorList)
 
 behaviorList = []
 behaviorList.append(BlinkBehaviorEaseInOut(bodyRef, bodyColor, ColorBrightness.HIGH, 1, 3.0, Color(rgb=(0.0, 0.0, 0.0))))
-personalityBehavior2 = ComposedBehavior(bodyRef, behaviorList)
+socialBehavior2 = ComposedBehavior(bodyRef, behaviorList)
 
-personalityBehaviorList = []
-personalityBehaviorList.append(personalityBehavior1)
-personalityBehaviorList.append(personalityBehavior2)
+socialBehaviorList = []
+socialBehaviorList.append(socialBehavior1)
+socialBehaviorList.append(socialBehavior2)
 
-mickeyPersonalityProfile = PersonalityProfile("MickeyPersonality", attentionCallBehavior, 30.0, personalityBehaviorList)
+mickeySocialProfile = SocialProfile("MickeySocial", attentionCallBehavior, 30.0, socialBehaviorList)
 
 behaviorList = []
 behaviorList.append(MoveBehaviorLoops(bodyRef, 30, MovementDirection.FORWARD, 2, 1.5))
@@ -85,5 +84,5 @@ mickeyCreativityProfile = CreativityProfile("MickeyCreative",
 	3.1, creativityRABDict, StoryArcBehaviorType.MIRROR)
 
 
-agent.interact(personalityProfile = mickeyPersonalityProfile, generalProfile=mickeyGeneralProfile, creativityProfile = mickeyCreativityProfile)
+agent.interact(socialProfile = mickeySocialProfile, generalProfile=mickeyGeneralProfile, creativityProfile = mickeyCreativityProfile)
 ```

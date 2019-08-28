@@ -15,7 +15,7 @@ SocialProfile(name, attentionCallBehavior, attentionCallBehaviorDelayInSeconds, 
 | name: string                                 | The name given to the profile. |
 | attentionCallBehavior: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) | [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) used when the robot performs an attention call. |
 | attentionCallBehaviorDelayInSeconds: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) | The time needed to activate an attention call. |
-| socialBehaviorList: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior)[] | An array with all the possible personality behaviors which can be triggered in the course of an interaction. |
+| socialBehaviorList: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior)[] | An array with all the possible social behaviors which can be triggered in the course of an interaction. |
 
 
 # Default SocialProfile

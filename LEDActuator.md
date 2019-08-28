@@ -1,4 +1,4 @@
-This class allows the direct manipulation of the robot’s crown lights (Depicted in the image below).
+This class allows the direct manipulation of the robot’s LED lights (depicted in the image below).
 
 ![LEDActuator.png](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/LEDActuator.png)
 
@@ -14,7 +14,7 @@ LEDActuator()
 setColor(green, red, blue) : void
 ```
 ### Description    
-This method commands the LEDs to display a certain color. The color pattern it uses is addictive GRB. GRB is used for code convenience (opposing to RGB) as the LED controller also uses this basic component ordering.
+This method commands the LEDs to display a certain color. The color pattern it uses is an addictive GRB. GRB is used for code convenience (opposing to RGB) as the LED controller also uses this basic component ordering.
 
 ### Parameters
 |Name: expected type| Description|

@@ -14,7 +14,7 @@ Mind(body, generalProfile, socialProfile, creativityProfile)
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | body: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) | A reference to the agent’s Body instance. |
 | generalProfile: [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) | Indicates the [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) the mind will consider during an interaction. |
-| personalityProfile: [PersonalityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile) | Indicates the [PersonalityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile) the mind will consider during an interaction. |
+| socialProfile: [PersonalityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SocialProfile) | Indicates the [SocialProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SocialProfile) the mind will consider during an interaction. |
 | creativityProfile: [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) | Indicates the [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) the mind will consider during an interaction. |
 | currBehavior: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) | The current behavior being performed by the robot. |
 | startTime: Time | The time that the interaction began. |
@@ -22,7 +22,7 @@ Mind(body, generalProfile, socialProfile, creativityProfile)
 | tLastTouchF: Time | The final moment of the last touch (end of the touch). |
 | tLastAttentionCall: Time | The time passed since the last attention call. |
 | wasTouched: bool | Flag which represents if the robot was touched. |
-| personalityOrCreativeTriggered: bool | Flag which represents if the robot will perform a creative or personality behavior (as opposed to a general one). |
+| socialOrCreativeTriggered: bool | Flag which represents if the robot will perform a creative or social behavior (as opposed to a general one). |
 | currStoryArcMoment: [StoryArc](https://github.com/patricialvesoliveira/YOLO-Software/wiki/EnumerationsAndConstants) | Represents the current story arc phase of the interaction. |
 | currRecognizedShape: [ShapeType](https://github.com/patricialvesoliveira/YOLO-Software/wiki/EnumerationsAndConstants) | Represents the current shape recognized by the Body (which uses [OpticalSensor](https://github.com/patricialvesoliveira/YOLO-Software/wiki/OpticalSensor)). |
 | isInteractionStarted: bool | Flag which reveals if the interaction start has been triggered. Does not differ from the actual interaction start. |
@@ -71,5 +71,5 @@ body = Body()
 generalProfile = (...)
 personalityProfile = (...)
 creativityProfile = (...)
-mind = Mind(body, generalProfile, personalityProfile, creativityProfile)
+mind = Mind(body, generalProfile, socialProfile, creativityProfile)
 ```

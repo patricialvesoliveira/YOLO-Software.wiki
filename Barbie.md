@@ -1,4 +1,4 @@
-This example is based on the [Barbie doll](https://pt.wikipedia.org/wiki/Barbie) character. Its uses the following profiles:
+This example is based on the [Barbie doll](https://pt.wikipedia.org/wiki/Barbie) character. It uses the following profiles:
 
 ### GeneralProfile:
 

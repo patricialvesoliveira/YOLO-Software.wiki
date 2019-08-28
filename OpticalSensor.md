@@ -15,7 +15,7 @@ OpticalSensor()
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | opticalSensor: Physical Optical Sensor | The connector for the mouse driver which monitors the robot optical sensor. |
-| state: [OpticalState](https://github.com/patricialvesoliveira/YOLO-Software/wiki/EnumerationsAndConstants) | The current state of the sensor. Either [TouchState.NOT_RECEIVING](https://github.com/patricialvesoliveira/YOLO-Software/wiki/EnumerationsAndConstants) when the sensor is not being used or [TouchState.RECEIVING](https://github.com/patricialvesoliveira/YOLO-Software/wiki/EnumerationsAndConstants) otherwise. |
+| state: [OpticalState](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Enumerations) | The current state of the sensor. Either [TouchState.NOT_RECEIVING](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Enumerations) when the sensor is not being used or [TouchState.RECEIVING](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Enumerations) otherwise. |
 | opticalShape: Vector2[] | The points which constitute the shape current recognized by the machine learning module. |
 | newOpticalInfo: Vector2[] | The last point of the current recognized shape. |
 | opticalSensorPosition | The current coordinates of the optical sensor. |

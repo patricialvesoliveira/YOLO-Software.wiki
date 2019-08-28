@@ -6,5 +6,7 @@ This page contains some examples created using our API. In these examples, the Y
 - [Bugs Bunny](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Bugs-Bunny)
 - [Genie](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Genie)
 
+To fully understand the examples, we recommend exploring our API first, namely our [Simple Behavior Hierarchy](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior-Hierarchy) and [Composed Behavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) modules.
+
 
  

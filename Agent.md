@@ -46,7 +46,7 @@ This method triggers the beginning of a new interaction.
 getBodyRef(): void
 ```
 ### Description
-This method returns the [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) instance associated to the agent. This instance is necessary when creating new [SimpleBehaviors](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior) and [ComposedBehaviors](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior).
+This method returns the [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) instance associated to the agent. This instance is necessary when creating new [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior) and [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior).
 
 # 
 

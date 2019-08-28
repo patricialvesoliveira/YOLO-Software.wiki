@@ -62,7 +62,7 @@ socialBehavior1 = ComposedBehavior(bodyRef, behaviorList)
 socialBehaviorList = []
 socialBehaviorList.append(socialBehavior1)
 
-barbieSocialProfile = SocialProfile("BarbieSocial", attentionCallBehavior, 30.0, personalityBehaviorList)
+barbieSocialProfile = SocialProfile("BarbieSocial", attentionCallBehavior, 30.0, socialBehaviorList)
 
 behaviorList = []
 behaviorList.append(MoveBehaviorLoops(bodyRef, 30, MovementDirection.FORWARD, 2, 1.5))

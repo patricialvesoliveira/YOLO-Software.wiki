@@ -1,4 +1,4 @@
-This class represents a behavior composed of several simple behaviors. When it is updated, started and stopped all the simple behaviors are updated, started and stopped accordingly. The behavior is over only when all simple behaviors are over.
+This class represents a behavior composed of several simple behaviors. When it is updated, started, and stopped all the simple behaviors are updated, started, and stopped accordingly. The behavior is over only when all simple behaviors are over.
 
 # Constructor and Attributes
 

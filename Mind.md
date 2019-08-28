@@ -14,7 +14,7 @@ Mind(body, generalProfile, socialProfile, creativityProfile)
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | body: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) | A reference to the agent’s Body instance. |
 | generalProfile: [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) | Indicates the [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) the mind will consider during an interaction. |
-| socialProfile: [PersonalityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SocialProfile) | Indicates the [SocialProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SocialProfile) the mind will consider during an interaction. |
+| socialProfile: [SocialProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SocialProfile) | Indicates the [SocialProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SocialProfile) the mind will consider during an interaction. |
 | creativityProfile: [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) | Indicates the [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) the mind will consider during an interaction. |
 | currBehavior: [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior) | The current behavior being performed by the robot. |
 | startTime: Time | The time that the interaction began. |

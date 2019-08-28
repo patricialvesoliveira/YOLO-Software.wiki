@@ -80,6 +80,6 @@ and selecting _Advanced Options/Expand Filesystem_. After this, the Raspberry sh
 ```
 To start the example, click on the touch sensor of YOLO. If no error is detected, **congratulations, you made it!**
 
-In the next wiki sections, you can explore more [examples](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Examples) of characters that were created by us. You can also use the [API documentation](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Documentation) to create your own characters. If you want to have a creativity-stimulating robot, you can choose between one of the following [social behaviors](https://github.com/patricialvesoliveira/YOLO-Software/wiki/PersonalityProfile) (Chatty, Aloof, or Harmonious) that already have creativity techniques implemented.
+In the next wiki sections, you can explore more [examples](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Examples) of characters that were created by us. You can also use the [API documentation](https://github.com/patricialvesoliveira/YOLO-Software/wiki/API-Documentation) to create your own characters. If you want to have a creativity-stimulating robot, you can choose between one of the following [social behaviors](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SocialProfile) (Chatty, Aloof, or Harmonious) that already have creativity techniques implemented.
 
 Enjoy!

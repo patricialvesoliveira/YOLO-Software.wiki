@@ -23,9 +23,9 @@ Mind(body, generalProfile, socialProfile, creativityProfile)
 | tLastAttentionCall: Time | The time passed since the last attention call. |
 | wasTouched: bool | Flag which represents if the robot was touched. |
 | socialOrCreativeTriggered: bool | Flag which represents if the robot will perform a creative or social behavior (as opposed to a general one). |
-| currStoryArcMoment: [StoryArc](https://github.com/patricialvesoliveira/YOLO-Software/wiki/EnumerationsAndConstants) | Represents the current story arc phase of the interaction. |
-| currRecognizedShape: [ShapeType](https://github.com/patricialvesoliveira/YOLO-Software/wiki/EnumerationsAndConstants) | Represents the current shape recognized by the Body (which uses [OpticalSensor](https://github.com/patricialvesoliveira/YOLO-Software/wiki/OpticalSensor)). |
-| isInteractionStarted: bool | Flag which reveals if the interaction start has been triggered. Does not differ from the actual interaction start. |
+| currStoryArcMoment: [StoryArc](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Enumerations) | Represents the current story arc phase of the interaction. |
+| currRecognizedShape: [ShapeType](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Enumerations) | Represents the current shape recognized by the Body (which uses [OpticalSensor](https://github.com/patricialvesoliveira/YOLO-Software/wiki/OpticalSensor)). |
+| isInteractionStarted: bool | Flag which reveals if the interaction start has been triggered. It does not differ from the actual interaction start. |
 | isInteractionFinished: bool | Flag which reveals if an interaction finish has been triggered. |
 | isMindFinished: bool | Flag which reveals if the current interaction has finished. |
 

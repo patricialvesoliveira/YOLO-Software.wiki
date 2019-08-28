@@ -1,4 +1,4 @@
-This structure allows the parameterization of the behaviors used by the robot when expressing creativity. this profile takes in account the different moments of the story arc associated with one interaction as well as the different possible shapes that can be identified by the robot while being held.
+This structure allows the parameterization of the behaviors used by the robot when expressing creativity. This profile takes into account different moments of the story arc (rising action, climax, and falling action) associated with different creativity-stimulating techniques (divergent and convergent thinking techniques).
 
 # Constructor and Attributes
 
@@ -36,7 +36,7 @@ The default profile does not include any behavior.
 
 # CreativityProfile Presets
 
-A concrete parameterization is used when one of three presets are used: "AFFECTIVE", "PUNK" and "ALOOF". It includes slow mirror and fast contrast behaviors for all shapes. those behaviors are scheduled differently when the robot enters the different phases of an interaction (as represented in the enumeration [StoryArc](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind-Related-Enumerations)). In the rising and falling action, it performs slow mirror movements and in the climax it resorts to fast contrast movements.
+A concrete parameterization is used when one of the three presets are used: "HARMONIOUS", "CHATTY" and "ALOOF". It includes slow mirror and fast contrast behaviors for all shapes. Those behaviors are scheduled differently when the robot enters the different stages of the storytelling arc during an interaction (as represented in the enumeration [StoryArc](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind-Related-Enumerations)). In the rising and falling action, it performs slow mirror movements and in the climax it resorts to fast contrast movements.
 
 | Behavior Name                         | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |

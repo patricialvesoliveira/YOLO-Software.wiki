@@ -1,4 +1,4 @@
-This example is based on the [Genie](https://pt.wikipedia.org/wiki/Genie_(Disney)) character. It uses the following profiles:
+This example is based on the [Genie](https://pt.wikipedia.org/wiki/Genie_(Disney)) cartoon character. It uses the following profiles:
 
 ### GeneralProfile:
 

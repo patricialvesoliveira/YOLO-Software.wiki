@@ -48,12 +48,3 @@ finishBehavior(): void
 ```
 ### Description
 This method stops the composed behavior if it is still executing.
-
-# 
-
-# Example
-
-**not sure about this**
-
-```python 
-```

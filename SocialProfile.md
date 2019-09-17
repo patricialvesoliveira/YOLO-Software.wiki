@@ -24,7 +24,7 @@ The current default SocialProfile corresponds to an empty behavior. Its `attenti
 
 # SocialProfile Presets
 
-Three presets were developed for the SocialProfile classes: "HARMONIOUS", "CHATTY" and "ALOOF". Their `attentionCallBehaviorDelayInSeconds` is set to the value `30`.
+Three presets were developed for the SocialProfile classes: "HARMONIOUS", "EXUBERANT" and "ALOOF". Their `attentionCallBehaviorDelayInSeconds` is set to the value `30`.
 
 The "HARMONIOUS" preset includes the following behaviors:
 
@@ -37,15 +37,15 @@ The "HARMONIOUS" preset includes the following behaviors:
 | Harmonious Social3   | \[1.0,0.25,0.0\] (orange) | Medium     | Ease in     | \-      | \-   | \-     | \-         | \-          | \-      | \-   |
 
 
-The "CHATTY" preset includes the following behaviors:
+The "EXUBERANT" preset includes the following behaviors:
 
 | Behavior Name                         | RGB                       | Brightness | Animation   | Dur.(s) | Rep. | Shape  | Speed(m/s) | Direction   | Dur.(s) | Rep. |
 | :----------------------- | :------------------------ | :--------- | :---------- | :------ | :--- | :----- | :--------- | :---------- | :------ | :--- |
-| Chatty Idle                | \[0.5,0.0,0.5\] (purple)  | High       | Ease in out | 2       | 1    | \-     | \-         | \-          | \-      | \-   |
-| Chatty Attention Call      | \[1.0,0.0,0.0\] (red)     | High       | Ease in-out | 3       | 1    | Spikes | 90         | Alternating | 1.5     | 2    |
-| Chatty Social1        | \[1.0,0.0,0.0\] (red)     | High       | Ease in-out | 4.5     | 1    | Spikes | 90         | Forward     | 1.5     | 3    |
-| Chatty Social2        | \[1.0,0.0,0.0\] (red)     | High       | Ease in-out | 4.5     | 1    | Loops  | 80         | Forward     | 1.5     | 3    |
-| Chatty Social3        | \[1.0,0.0,0.0\] (red)     | High       | Ease in-out | 3       | 1    | \-     | \-         | \-          | \-      | \-   |
+| Exuberant Idle                | \[0.5,0.0,0.5\] (purple)  | High       | Ease in out | 2       | 1    | \-     | \-         | \-          | \-      | \-   |
+| Exuberant Attention Call      | \[1.0,0.0,0.0\] (red)     | High       | Ease in-out | 3       | 1    | Spikes | 90         | Alternating | 1.5     | 2    |
+| Exuberant Social1        | \[1.0,0.0,0.0\] (red)     | High       | Ease in-out | 4.5     | 1    | Spikes | 90         | Forward     | 1.5     | 3    |
+| Exuberant Social2        | \[1.0,0.0,0.0\] (red)     | High       | Ease in-out | 4.5     | 1    | Loops  | 80         | Forward     | 1.5     | 3    |
+| Exuberant Social3        | \[1.0,0.0,0.0\] (red)     | High       | Ease in-out | 3       | 1    | \-     | \-         | \-          | \-      | \-   |
 
 
 The "ALOOF" preset includes the following behaviors:

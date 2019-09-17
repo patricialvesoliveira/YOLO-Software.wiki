@@ -1,4 +1,4 @@
-This class is responsible for initializing the robot, given the social and creativity profiles. Instances of agent automatically generate a [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) instance which can be obtained using `getBodyRef`. Agent encapsulates all the functionalities of our robot and commands it to act through the method `interact`.
+This class is responsible for initializing the robot, given the social and creativity profiles. Instances of agent automatically generate a [Control](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Control) instance which can be obtained using `getControlRef`. Agent encapsulates all the functionalities of our robot and commands it to act through the method `interact`.
 
 # Constructor and Attributes
 
@@ -13,8 +13,8 @@ Agent(name)
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
 | name: string                                 | The name given to the agent.                                                        |
-| body: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body)  | The Body of this agent instance.                                                    |
-| mind: [Mind](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind) | The Mind of this agent instance.                                                    |
+| control: [Control](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Control)  | The Control of this agent instance.                                                    |
+| planning: [Planning](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Planning) | The Planning of this agent instance.                                                    |
 | defaultCreativityProfile: [SocialProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SocialProfile) | The default [SocialProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SocialProfile) to be considered when no other one is parameterized. The value of this attribute in the current version of the software is also included in the page describing the [SocialProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SocialProfile). |
 | defaultGeneralProfile: [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) | The default [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile) to be considered when no other one is parameterized. The value of this attribute in the current version of the software is also included in the page describing the [CreativityProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/CreativityProfile). |
 | defaultGeneralProfile: [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) | The default [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile) to be considered when no other one is parameterized. The value of this attribute in the current version of the software is also included in the page describing the [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile).    |
@@ -43,10 +43,10 @@ This method triggers the beginning of a new interaction.
 # 
 
 ```python 
-getBodyRef(): void
+getControlRef(): void
 ```
 ### Description
-This method returns the [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) instance associated to the agent. This instance is necessary when creating new [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior) and [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior).
+This method returns the [Control](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Control) instance associated to the agent. This instance is necessary when creating new [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior) and [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior).
 
 # 
 
@@ -54,7 +54,7 @@ This method returns the [Body](https://github.com/patricialvesoliveira/YOLO-Soft
 
 ```python
 agent = Agent("YOLO")
-body = agent.getBodyRef()   
+control = agent.getControlRef()   
 (...)
     
 #first interaction using custom behaviors

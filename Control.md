@@ -1,4 +1,4 @@
-[Control](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Control) coordinates the actions related to the sensor and actuator classes ([TouchSensor](https://github.com/patricialvesoliveira/YOLO-Software/wiki/TouchSensor) , [OpticalSensor](https://github.com/patricialvesoliveira/YOLO-Software/wiki/OpticalSensor), [LEDActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/LEDActuator), [WheelActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/WheelActuator)).
+`Control` coordinates the actions related to the sensor and actuator classes ([TouchSensor](https://github.com/patricialvesoliveira/YOLO-Software/wiki/TouchSensor) , [OpticalSensor](https://github.com/patricialvesoliveira/YOLO-Software/wiki/OpticalSensor), [LEDActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/LEDActuator), [WheelActuator](https://github.com/patricialvesoliveira/YOLO-Software/wiki/WheelActuator)).
 
 # Constructor and Attributes
 

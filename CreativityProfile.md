@@ -51,27 +51,27 @@ creativitySlowBehaviorDict = {}
 creativityFastBehaviorDict = {}
 
 behaviorList = []
-behaviorList.append(MoveBehaviorLoops(bodyRef, 95, MovementDirection.FORWARD, 2, 1.5))
-behaviorList.append(BlinkBehaviorEaseInOut(bodyRef, bodyColor, ColorBrightness.HIGH, 2, 3.0, Color(rgb=(0.0, 0.0, 0.0))))
-curvedFastBehavior = ComposedBehavior(bodyRef, behaviorList)
+behaviorList.append(MoveBehaviorLoops(controlRef, 95, MovementDirection.FORWARD, 2, 1.5))
+behaviorList.append(BlinkBehaviorEaseInOut(controlRef, controlColor, ColorBrightness.HIGH, 2, 3.0, Color(rgb=(0.0, 0.0, 0.0))))
+curvedFastBehavior = ComposedBehavior(controlRef, behaviorList)
 creativityFastBehaviorDict[ShapeType.CURVED] = curvedFastBehavior
     
 behaviorList = []
-behaviorList.append(MoveBehaviorLoops(bodyRef, 30, MovementDirection.FORWARD, 2, 3.5))
-behaviorList.append(BlinkBehaviorEaseInOut(bodyRef, bodyColor, ColorBrightness.HIGH, 2, 7.0, Color(rgb=(0.0, 0.0, 0.0))))
-curvedSlowBehavior = ComposedBehavior(bodyRef, behaviorList)
+behaviorList.append(MoveBehaviorLoops(controlRef, 30, MovementDirection.FORWARD, 2, 3.5))
+behaviorList.append(BlinkBehaviorEaseInOut(controlRef, controlColor, ColorBrightness.HIGH, 2, 7.0, Color(rgb=(0.0, 0.0, 0.0))))
+curvedSlowBehavior = ComposedBehavior(controlRef, behaviorList)
 creativitySlowBehaviorDict[ShapeType.CURVED] = curvedSlowBehavior
     
 behaviorList = []
-behaviorList.append(MoveBehaviorLoops(bodyRef, 95, MovementDirection.FORWARD, 2, 1.5))
-behaviorList.append(BlinkBehaviorEaseInOut(bodyRef, bodyColor, ColorBrightness.HIGH, 2, 3.0, Color(rgb=(0.0, 0.0, 0.0))))
-loopsFastBehavior = ComposedBehavior(bodyRef, behaviorList)
+behaviorList.append(MoveBehaviorLoops(controlRef, 95, MovementDirection.FORWARD, 2, 1.5))
+behaviorList.append(BlinkBehaviorEaseInOut(controlRef, controlColor, ColorBrightness.HIGH, 2, 3.0, Color(rgb=(0.0, 0.0, 0.0))))
+loopsFastBehavior = ComposedBehavior(controlRef, behaviorList)
 creativityFastBehaviorDict[ShapeType.LOOPS] = loopsFastBehavior
     
 behaviorList = []
-behaviorList.append(MoveBehaviorLoops(bodyRef, 30, MovementDirection.FORWARD, 2, 3.5))
-behaviorList.append(BlinkBehaviorEaseInOut(bodyRef, bodyColor, ColorBrightness.HIGH, 2, 7.0, Color(rgb=(0.0, 0.0, 0.0))))
-loopsSlowBehavior = ComposedBehavior(bodyRef, behaviorList)
+behaviorList.append(MoveBehaviorLoops(controlRef, 30, MovementDirection.FORWARD, 2, 3.5))
+behaviorList.append(BlinkBehaviorEaseInOut(controlRef, controlColor, ColorBrightness.HIGH, 2, 7.0, Color(rgb=(0.0, 0.0, 0.0))))
+loopsSlowBehavior = ComposedBehavior(controlRef, behaviorList)
 creativitySlowBehaviorDict[ShapeType.LOOPS] = loopsSlowBehavior
     
 (...)

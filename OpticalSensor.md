@@ -49,5 +49,5 @@ Getter for `opticalShape`.
 # Example
 
 ```python 
-shapeWasRecognized = (self.body.getOpticalSensor().getState() == OpticalState.FINISHED)
+shapeWasRecognized = (self.control.getOpticalSensor().getState() == OpticalState.FINISHED)
 ```

@@ -8,5 +8,5 @@ YOLO uses Machine Learning to determine the shape of the movement of the robot. 
 
 We run these features through a KNN algorithm to find the shape from a given input. KNN classifier classifies the input into one of the following outputs: Circle, Rectangles, Loops, Spikes, Curls, and Straight Line.
 
-![UMLOverview](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/MLWorkFlow.png)
+![UMLOverview](https://github.com/patricialvesoliveira/YOLO-Software/wiki/images/MLWorkFlow.pdf)
 The prediction accuracy for this model with n=3 is 94%.

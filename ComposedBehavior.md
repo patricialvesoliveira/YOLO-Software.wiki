@@ -5,14 +5,14 @@ This class represents a behavior composed of several simple behaviors. When it i
 ### Constructor
 
 ```python 
-ComposedBehavior(bodyRef, behaviorList)
+ComposedBehavior(controlRef, behaviorList)
 ```
 
 ### Attributes
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
-| bodyRef: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) | A reference to the [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) of the [Agent](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Agent) instance being applied. This reference is needed so that the behavior has access to the actuators while it is being executed. |
+| controlRef: [Control](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Control) | A reference to the [Control](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Control) of the [Agent](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Agent) instance being applied. This reference is needed so that the behavior has access to the actuators while it is being executed. |
 | behaviorList: [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior)[] | The list of [SimpleBehaviors](https://github.com/patricialvesoliveira/YOLO-Software/wiki/SimpleBehavior) that constitute this [ComposedBehavior](https://github.com/patricialvesoliveira/YOLO-Software/wiki/ComposedBehavior). |
 
 

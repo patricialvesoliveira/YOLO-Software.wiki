@@ -38,5 +38,5 @@ Getter for the state attribute.
 # Example
 
 ```python 
-isRobotBeingTouched = (self.body.getTouchSensor().getState() == TouchState.TOUCHING)
+isRobotBeingTouched = (self.control.getTouchSensor().getState() == TouchState.TOUCHING)
 ```

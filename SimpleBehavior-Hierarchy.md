@@ -5,14 +5,14 @@ Two child classes [SimpleBehavior](https://github.com/patricialvesoliveira/YOLO-
 ### Constructor
 
 ```python 
-BlinkBehavior(bodyRef, blinkColor, brightness, maxBehaviorRepetitions, duration, defaultColor)
+BlinkBehavior(controlRef, blinkColor, brightness, maxBehaviorRepetitions, duration, defaultColor)
 ```
 
 ### Attributes
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
-| bodyRef: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) | A reference to the agent's [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) instance.                                                        |
+| controlRef: [Control](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Control) | A reference to the agent's [Control](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Control) instance.                                                        |
 | blinkColor: [Color](https://pypi.org/project/colour/) | The color of the behavior's blink procedure. |
 | brightness: [ColorBrightness](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Enumerations) | The brightness of the behavior's blink procedure. |
 | maxBehaviorRepetitions: int | The total number of times the behavior is executed. |
@@ -71,14 +71,14 @@ This method applies a smooth transition between colors considering a certain rat
 ### Constructor
 
 ```python 
-MoveBehavior(bodyRef, movementSpeed, movementDirection, maxBehaviorRepetitions, duration)
+MoveBehavior(controlRef, movementSpeed, movementDirection, maxBehaviorRepetitions, duration)
 ```
 
 ### Attributes
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
-| bodyRef: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) | A reference to the agent's [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) instance.                                                        |
+| controlRef: [Control](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Control) | A reference to the agent's [Control](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Control) instance.                                                        |
 | movementSpeed: decimal | The speed to which the robot moves. |
 | movementDirection: [MovementDirection](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Enumerations) | The brightness of the behavior's blink procedure. |
 | maxBehaviorRepetitions: int |  The total number of times the behavior is executed. |
@@ -170,8 +170,8 @@ This method checks if the behavior is over.
 # Example
 
 ```python
-moveBehaviorExample = MoveBehaviorLoops(bodyRef, 95, MovementDirection.FORWARD, 2, 1.5)
-blinkBehaviorExample = BlinkBehaviorEaseInOut(bodyRef, bodyColor, ColorBrightness.HIGH, 2, 3.0, Color(rgb=(0.0, 0.0, 1.0)))
+moveBehaviorExample = MoveBehaviorLoops(controlRef, 95, MovementDirection.FORWARD, 2, 1.5)
+blinkBehaviorExample = BlinkBehaviorEaseInOut(controlRef, controlColor, ColorBrightness.HIGH, 2, 3.0, Color(rgb=(0.0, 0.0, 1.0)))
 while true:
   moveBehaviorExample.applyBehavior()
   if moveBehaviorExample.isOver:

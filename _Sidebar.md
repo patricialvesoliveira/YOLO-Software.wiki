@@ -9,8 +9,8 @@
 
 **High-level classes**
 - [Agent](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Agent)
-- [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body)
-- [Mind](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Mind)
+- [Control](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Control)
+- [Planning](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Planning)
 
 **Profile classes**
 - [GeneralProfile](https://github.com/patricialvesoliveira/YOLO-Software/wiki/GeneralProfile)

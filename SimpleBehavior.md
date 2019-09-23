@@ -5,14 +5,14 @@ This class represents a behavior using directly the actuators of the robot.
 ### Constructor
 
 ```python 
-SimpleBehavior(bodyRef, maxBehaviorRepetitions, duration)
+SimpleBehavior(controlRef, maxBehaviorRepetitions, duration)
 ```
 
 ### Attributes
 
 |Name: expected type| Description|
 |----------------------------------------------|-------------------------------------------------------------------------------------|
-| bodyRef: [Body](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Body) | A reference to the Body of the Agent instance being applied. This reference is needed so that the behavior has access to the actuators while it is being executed. |
+| controlRef: [Control](https://github.com/patricialvesoliveira/YOLO-Software/wiki/Control) | A reference to the Control of the Agent instance being applied. This reference is needed so that the behavior has access to the actuators while it is being executed. |
 | maxBehaviorRepetitions: int |  The total number of times the behavior is executed. |
 | duration: float | The duration of the behavior in seconds. |
 

@@ -65,18 +65,18 @@ The "ALOOF" preset includes the following behaviors:
 # Example
 
 ```python 
-bodyColor = Color(rgb=(0.2,0.0,0.0))
-bodyRef = agent.getBodyRef()
+controlColor = Color(rgb=(0.2,0.0,0.0))
+controlRef = agent.getControlRef()
     
 behaviorList = []
-behaviorList.append(BlinkBehaviorEaseOut(bodyRef, bodyColor, ColorBrightness.HIGH, 3, 1.0, Color(rgb=(0.0, 0.0, 0.0))))
-attentionCallBehavior = ComposedBehavior(bodyRef, behaviorList)
+behaviorList.append(BlinkBehaviorEaseOut(controlRef, controlColor, ColorBrightness.HIGH, 3, 1.0, Color(rgb=(0.0, 0.0, 0.0))))
+attentionCallBehavior = ComposedBehavior(controlRef, behaviorList)
     
     
 behaviorList = []
-behaviorList.append(BlinkBehaviorEaseInOut(bodyRef, bodyColor, ColorBrightness.HIGH, 1, 4.5, Color(rgb=(0.0, 0.0, 0.0))))
-behaviorList.append(MoveBehaviorCircle(bodyRef, 90, MovementDirection.FORWARD, 3, 1.5))
-socialBehavior1 = ComposedBehavior(bodyRef, behaviorList)
+behaviorList.append(BlinkBehaviorEaseInOut(controlRef, controlColor, ColorBrightness.HIGH, 1, 4.5, Color(rgb=(0.0, 0.0, 0.0))))
+behaviorList.append(MoveBehaviorCircle(controlRef, 90, MovementDirection.FORWARD, 3, 1.5))
+socialBehavior1 = ComposedBehavior(controlRef, behaviorList)
     
     
 socialBehaviorList = []
